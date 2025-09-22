@@ -121,7 +121,7 @@ foreach ($group in $groups.Keys) {
             $mgr = $userByEmail[$mgrEmail]
             $mgrName = if ($mgr) { $mgr.DisplayName } else { $mgrEmail }
             $mgrRole = if ($mgr) { $mgr.JobTitle } else { "Manager" }
-            $md += "### $mgrName ($mgrRole)\n\n"
+            $md += "### $mgrName ($mgrRole)`n`n"
             $md += "| Name | Role | Email | Reports To (Email) |`n"
             $md += "|------|------|-------|-------------------|`n"
             $directs = $groupUsers | Where-Object {
@@ -144,7 +144,7 @@ foreach ($group in $groups.Keys) {
                 if ($u.Manager -and $u.Manager.AdditionalProperties -and $u.Manager.AdditionalProperties.mail) {
                     $managerEmail = $u.Manager.AdditionalProperties.mail
                 }
-                $md += "| $name | $role | $u.Mail | $managerEmail |`n"
+                $md += "| $name | $role | $($u.Mail) | $managerEmail |`n"
             }
             $md += "`n"
         }
