@@ -1,0 +1,19 @@
+# Ignore generated member directory
+premise-members.md
+
+# Ignore PowerShell module downloads and temp files
+*.psd1
+*.psm1
+*.ps1xml
+*.xaml
+*.dll
+*.nupkg
+*.log
+*.tmp
+
+# Ignore VSCode settings
+.vscode/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db

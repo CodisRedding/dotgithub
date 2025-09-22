@@ -1,3 +1,7 @@
+<!--
+Copilot/AI: This file lists key team members, their roles, and contact info for project collaboration, code review, escalation, and task delegation. Use this file to suggest contacts for code review, escalation, or technical questions based on role or department. Keep this file up to date for accurate suggestions.
+-->
+
 # Premise Members Directory
 
 This file is auto-generated from Microsoft 365 directory.  
@@ -6,603 +10,513 @@ Lists key team members, their roles, and contact info for collaboration, code re
 
 | Name | Role | Email |
 |------|------|-------|
-| Al Mayo.PH | Developer 2, PHiXiT | Al.Mayo@PremiseHealth.com |
-| Amanda Williamson | Dir, Talent Management | Amanda.Williamson@PremiseHealth.com |
-| Andrew Oharo.PH | Analyst, Bus Intllgnce | Andrew.Oharo@premisehealth.com |
-| Andrew Oharo | Dir, Bus Intelligence | Andrew.Oharo@PremiseHealth.com |
-| Angela Baltimore | ZZZA – Corporate | Angela.Baltimore@premisehealth.com |
-| Angela Baltimore | ZZZA – Corporate | ABaltimore@ehealthscreenings.com |
-| Anthony Hawks | VP, Infrastructure | Anthony.Hawks@PremiseHealth.com |
-| Ben Stiltner.PH | Admin, Database | Ben.Stiltner@PremiseHealth.com |
-| Ben Stiltner | Admin, Database Sr | Ben.Stiltner@PremiseHealth.com |
-| Brad Murphy | AVP, Account Development | Brad.Murphy@PremiseHealth.com |
-| Branden Brown | Dev, Bus Intelligence | Branden.Brown@PremiseHealth.com |
-| Brandon Swift.PH | Dev, Development Sr | Brandon.Swift@PremiseHealth.com |
-| Brandon Swift | Dev, Development Sr | Brandon.Swift@PremiseHealth.com |
-| Brian Dussault.PH | Analyst, Bus Intllgnce Sr | brian.dussault@premisehealth.com |
-| Caitlin McNulty | Analyst, Program SB | caitlin.mcnulty@sbwell.com |
-| Candida Cleve-Bannister.PH | Analyst, BI | Candida.Cleve.Bannister@PremiseHealth.com |
-| Candida Cleve-Bannister | Analyst, Bus Intel Sr | Candida.Cleve.Bannister@PremiseHealth.com |
-| Chelsee Arnold | Dev, Bus Intelligence | Chelsee.Arnold@PremiseHealth.com |
-| Chris Fromhold | Analyst, Tlnt Analytic Sr | Chris.Fromhold@PremiseHealth.com |
-| Chris Shumate.PH | Dev, Development Sr | Chris.Shumate@premisehealth.com |
-| Chris Shumate | Mgr, Development | Chris.Shumate@PremiseHealth.com |
-| Chris Warley.PH | Analyst, BI Sr. | Chris.Warley@PremiseHealth.com |
-| Chris Warley | Dir, Bus Intelligence | Chris.Warley@PremiseHealth.com |
-| Chuck Sears.PH | Team Lead, Database Admin | Chuck.Sears@PremiseHealth.com |
-| Chuck Sears | Team Lead, Database Admin | Chuck.Sears@PremiseHealth.com |
-| Cody Jones.PH | Dev, PHiXiT 1 | Cody.Jones@PremiseHealth.com |
-| Conner Blanton | Dev, Development Sr | conner.blanton@sbwell.com |
-| Courtney Bush.PH | Architect, PHiXiT | Courtney.Bush@PremiseHealth.com |
-| Curt Johnson.PH | Engineer, Network Sr | Curt.Johnson@PremiseHealth.com |
-| Dan Daffer.PH | Architect, Infrastructure | Dan.Daffer@PremiseHealth.com |
-| Dan Daffer | Architect, Infrastructure | Dan@SBWell.com |
-| David Alvarado | ZZZA – Corporate | Dalvarado@ehealthscreenings.com |
-| David Bruton | ZZZA – Corporate | dbruton@ehealthscreenings.com |
-| David Martens | Dev, Development 2 | David.Martens@PremiseHealth.com |
-| David Payne.PH | Analyst, BI | David.Payne@PremiseHealth.com |
-| David Payne | Analyst, Bus Intelligence | David.Payne@PremiseHealth.com |
-| David Sanchez.PH | ZZZA – Corporate | david.sanchez@premisehealth.com |
-| David Sanchez | ZZZA – Corporate | David.Sanchez@PremiseHealth.com |
-| David Tordoff.PH | Analyst, Bus Intllgnce Sr | David.Tordoff@PremiseHealth.com |
-| David Tordoff | Dev, Bus Intelligence Sr. | David.Tordoff@PremiseHealth.com |
-| Dean Chestnutt.PH | Dev, Bus Intelligence | Dean.Chestnutt@premisehealth.com |
-| Dean Chestnutt | Dev, Bus Intelligence Sr. | Dean.Chestnutt@PremiseHealth.com |
-| Deanna Gerdesmeier | Spec, Talent Mgmt Sr. | Deanna.Gerdesmeier@PremiseHealth.com |
-| Derek Brochu | Chief Strat & Dev Officer | Derek.Brochu@PremiseHealth.com |
-| Digvijay Singh.PH | Analyst, Bus Intllgnce Sr | Digvijay.Singh@PremiseHealth.com |
-| Digvijay Singh | Dev, Bus Intelligence Sr. | Digvijay.Singh@PremiseHealth.com |
-| Divya Madurai Gunasheelan.PH | Dev, Bus Intelligence | Divya.Gunasheelan@premisehealth.com |
-| Divya Madurai Gunasheelan | Dev, Bus Intelligence Sr. | Divya.Gunasheelan@PremiseHealth.com |
-| Ed Bush | Dir, Development | Ed.Bush@PremiseHealth.com |
-| Ed Bush | Dir, Development | Ed.Bush@PremiseHealth.com |
-| Eddie Salinas.PH | ZZZA – Corporate | Eddie.Salinas@premisehealth.com |
-| Edvin Saletovic | Dev, Development 2 | Edvin.Saletovic@premisehealth.com |
-| Edvin Saletovic | Dev, Development 2 | Edvin.Saletovic@PremiseHealth.com |
-| Emily Berry | AVP, Account Development | Emily.Berry@PremiseHealth.com |
-| Emily Blevins | Mgr, Learning & Dvlpmnt | Emily.Blevins@PremiseHealth.com |
-| Emmett Drake.PH | Engineer, Network Sr | Emmett.Drake.PH@premisehealth.com |
-| Eric Henninger.PH | Analyst, Reporting FP&A | Eric.Henninger@PremiseHealth.com |
-| Eric Medlin | Dev, Development Sr | eric.medlin@sbwell.com |
-| Federico Balbi | ZZZA – Corporate | fbalbi@ehealthscreenings.com |
-| Gabriel Harr | Analyst, CRM Admin | Gabriel.Harr@PremiseHealth.com |
-| Geoff Richey | Dir, Development | Geoff@sbwell.com |
-| Gregory Escobar | Engineer, Systems | Gregory.Escobar@PremiseHealth.com |
-| Harry Weeden | Engineer, Systems Sr | Harry.Weeden@PremiseHealth.com |
-| Ian Nguyen | Dev, Bus Intelligence | Ian.Nguyen@PremiseHealth.com |
-| James Inger | Engineer, Cloud Sr | James.Inger@PremiseHealth.com |
-| Jason Weinstein | SVP, IT Architecture | Jason.Weinstein@PremiseHealth.com |
-| Javier Pacheco | Admin, Cloud Systems | Javier.Pacheco@premisehealth.com |
-| Javier Pacheco | Admin, Cloud Systems | Javier.Pacheco@PremiseHealth.com |
-| Jayden Fuqua.PH | Contract, Agency Corporate | Jayden.Fuqua@PremiseHealth.com |
-| Jayden Fuqua | ZZZA – Corporate | JFuqua@ehealthscreenings.com |
-| Jeff Bair | Tech Lead, Systems | Jeff.Bair@PremiseHealth.com |
-| Jeff TeHennepe.PH | Dir, BI | jeff.tehennepe@premisehealth.com |
-| Jeff TeHennepe | AVP, Bus Intelligence | Jeff.TeHennepe@PremiseHealth.com |
-| Jen Solima.PH | Dev, Development 1 | Jen.Solima@Premisehealth.com |
-| Jen Solima | Dev, Development 2 | Jen.Solima@PremiseHealth.com |
-| Jessica Lopez | Analyst, Program SB | jessica.lopez@sbwell.com |
-| John Carpenter | Architect, Cloud Services | John.Carpenter@PremiseHealth.com |
-| John Fellers.PH | Engineer, Systems Sr | John.Fellers@PremiseHealth.com |
-| John Fellers | Team Lead, Systems | John.Fellers@PremiseHealth.com |
-| John Manning | VP, Development | John.Manning@PremiseHealth.com |
-| Jordan Evatt.PH | Dev, Development Sr | Jordan.Evatt@PremiseHealth.com |
-| Jordan Evatt | Engineer, Cloud Sr | Jordan.Evatt@PremiseHealth.com |
-| Joshua Davies.PH | Dev, Bus Intelligence | Joshua.Davies@premisehealth.com |
-| Joshua Davies | Dev, Bus Intelligence Sr. | Joshua.Davies@PremiseHealth.com |
-| Justin Smith | Engineer, Systems Sr | Justin.Smith@premisehealth.com |
-| Justin Smith | Engineer, Systems Sr | Justin.Smith@PremiseHealth.com |
-| Justin Trandel | Analyst, Compensation Sr | Justin.Trandel@PremiseHealth.com |
-| Kathy Elskamp | Dir, Software Prdct Mgmt | Kathy.Elskamp@PremiseHealth.com |
-| Kirsten Sutter | Writer, Bus Dev Strategy | Kirsten.Sutter@PremiseHealth.com |
-| LaToya Gibson | Dir, Learning & Dvlpmnt | LaToya.Gibson@PremiseHealth.com |
-| Lauren Korosa.PH | Analyst, Bus Intllgnce Sr | Lauren.Korosa@PremiseHealth.com |
-| Lauren Korosa | Mgr, Bus Intelligence | Lauren.Korosa@PremiseHealth.com |
-| Lizbeth Cedillo.PH | Analyst, QA Sr. | Lizbeth.Cedillo@PremiseHealth.com |
-| Loren Daniel | Spec, Learning & Dev Sr. | Loren.Daniel@PremiseHealth.com |
-| Louis Murphy | ZZZA – Corporate | lmurphy@ehealthscreenings.com |
-| Luke.Johnson.PH | Dev, Development Sr | luke.johnson@premisehealth.com |
-| Luke Johnson | Dev, Development 2 | Luke.Johnson@PremiseHealth.com |
-| Mark Layne.PH | Dir, Infra Systems | Mark.Layne@PremiseHealth.com |
-| Mark Layne | Dir, Systems | Mark.Layne@PremiseHealth.com |
-| Mark Miner | ZZZA – Other | Mark.Miner@premisehealth.com |
-| Mark Miner | ZZZA – Other | Mark.Miner@PremiseHealth.com |
-| Matthew.Whipple.PH | Engineer, Network Sr | Matthew.Whipple@premisehealth.com |
-| Meghan Ward | Dir, Software Prdct Mgmt | Meghan@sbwell.com |
-| Michael Graham.PH | Analyst, BI Sr. | Michael.Graham@PremiseHealth.com |
-| Michael Graham | Dev, Bus Intelligence Sr. | Michael.Graham@PremiseHealth.com |
-| Michael Granillo.PH | Analyst, BI Sr. | Michael.Granillo@PremiseHealth.com |
-| Michael Granillo | Dev, Bus Intelligence Sr. | Michael.Granillo@PremiseHealth.com |
-| Michael Price | Dev, Bus Intelligence | Michael.Price@PremiseHealth.com |
-| Mike Ernst.PH | Analyst, Bus Intllgnce Sr | Mike.Ernst@PremiseHealth.com |
-| Naomi Hill | Spec, Learning & Dvlpmnt | Naomi.Hill@PremiseHealth.com |
-| Nate Kostrba | Dir, Cloud Services | Nate.Kostrba@PremiseHealth.com |
-| Nathan.Brewer.PH | Engineer, Network Sr | Nathan.Brewer@premisehealth.com |
-| Nicole.Lina.PH | Developer Sr, PHiXiT | Nicole.Lina@premisehealth.com |
-| Noah Lackey | Dev, Development 1 | noah.lackey@sbwell.com |
-| Ray Rojas | ZZZA – Corporate | Ray.Rojas@premisehealth.com |
-| Ray Rojas | ZZZA – Corporate | RRojas@ehealthscreenings.com |
-| Redford Ferreras | Admin, Cloud Systems | Redford.Ferreras@PremiseHealth.com |
-| Rhea Huffman.PH | Dev, Bus Intelligence | Rhea.Huffman@premisehealth.com |
-| Rick Sellers | Admin, Database Sr | Rick.Sellers@PremiseHealth.com |
-| Robert Baltimore | ZZZA – Corporate | rbaltimore@ehealthscreenings.com |
-| Rocky Assad.PH | Dev, Development Sr | Rocky.Assad@PremiseHealth.com |
-| Rocky Assad | Dev, Development Sr | Rocky.Assad@PremiseHealth.com |
-| Ryan.Brewer.PH | Developer Sr, PHiXiT | Ryan.Brewer@PremiseHealth.com |
-| Sabine Lacroix | Analyst, Compensation | Sabine.Lacroix@PremiseHealth.com |
-| Sakshi Mude | Dev, Bus Intelligence | Sakshi.Mude@PremiseHealth.com |
-| Sarah Roschitz | Mgr, Growth Enablement | Sarah.Roschitz@premisehealth.com |
-| Seema Harshan.PH | Analyst, QA | seema.harshan@premisehealth.com |
-| Shayla Davis | VP, Org Development | Shayla.Davis@PremiseHealth.com |
-| Snigdha Venkatramolla | Analyst, Qlty Assurnce | Snigdha.Venk@premisehealth.com |
-| Spencer Bloxham | AVP, Account Development | Spencer.Bloxham@PremiseHealth.com |
-| AZCNADMIN |  | SVC-P-AZCNADMIN@premisehealth.com |
-| SVC-P-O365Backup |  | SVC-P-O365Backup@premisehealth.com |
-| SVC-P-SQL-SharePoint |  | SVC-P-SQL-SharePoint@premisehealth.com |
-| Swapna Giripragada.PH | Analyst, QA | Swapna.Giripragada@PremiseHealth.com |
-| Talend User | IT Test Account | Talend.User@PremiseHealth.com |
-| Tim Stoffel.PH | Analyst, QA | Tim.Stoffel@PremiseHealth.com |
-| Todd Amicon | ZZZA – Corporate | todd.amicon@sbwell.com |
-| Tom Landskron | Dev, Bus Intelligence Sr. | Tom.Landskron@PremiseHealth.com |
-| Tom Williams | Dev, Development 1 | Tom.Williams@sbwell.com |
-| Vaughn Halsey.PH | Engineer, SAMM Sr. | Vaughn.Halsey@PremiseHealth.com |
-| Warren Russell.PH | Dir, Bus Intelligence | warren.russell@premisehealth.com |
-| Warren Russell | Dir, Bus Intelligence | Warren.Russell@PremiseHealth.com |
-| Wesley.Whitaker.PH | Engineer, Network Sr | Wes.Whitaker@PremiseHealth.com |
-| Will Daniel.PH | Mgr, BI | Will.Daniel@PremiseHealth.com |
-| Yana James | Mgr, Talent Analytics | Yana.James@PremiseHealth.com |
-| Zia Ullah.PH | Manager, QA | Zia.Ullah@PremiseHealth.com |
+| Al Mayo.PH | Developer 2, PHiXiT | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Amanda Williamson | Dir, Talent Management | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Andrew Oharo.PH | Analyst, Bus Intllgnce | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Angela Baltimore | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Angela Baltimore | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Anthony Hawks | VP, Infrastructure | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ben Stiltner.PH | Admin, Database | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brad Murphy | AVP, Account Development | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Branden Brown | Dev, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brandon Swift.PH | Dev, Development Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brian Dussault.PH | Analyst, Bus Intllgnce Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Caitlin McNulty | Analyst, Program SB | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Candida Cleve-Bannister.PH | Analyst, BI | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Chelsee Arnold | Dev, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Chris Fromhold | Analyst, Tlnt Analytic Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Chris Shumate.PH | Dev, Development Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Chris Warley.PH | Analyst, BI Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Chuck Sears.PH | Team Lead, Database Admin | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cody Jones.PH | Dev, PHiXiT 1 | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Conner Blanton | Dev, Development Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Courtney Bush.PH | Architect, PHiXiT | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Curt Johnson.PH | Engineer, Network Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dan Daffer.PH | Architect, Infrastructure | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dan Daffer | Architect, Infrastructure | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David Alvarado | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David Bruton | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David Martens | Dev, Development 2 | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David Payne.PH | Analyst, BI | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David Sanchez.PH | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David Tordoff.PH | Analyst, Bus Intllgnce Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dean Chestnutt.PH | Dev, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Deanna Gerdesmeier | Spec, Talent Mgmt Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Derek Brochu | Chief Strat & Dev Officer | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Digvijay Singh.PH | Analyst, Bus Intllgnce Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Divya Madurai Gunasheelan.PH | Dev, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ed Bush | Dir, Development | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Eddie Salinas.PH | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Edvin Saletovic | Dev, Development 2 | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Emily Berry | AVP, Account Development | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Emily Blevins | Mgr, Learning & Dvlpmnt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Emmett Drake.PH | Engineer, Network Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Eric Henninger.PH | Analyst, Reporting FP&A | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Eric Medlin | Dev, Development Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Federico Balbi | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Gabriel Harr | Analyst, CRM Admin | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Geoff Richey | Dir, Development | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Gregory Escobar | Engineer, Systems | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Harry Weeden | Engineer, Systems Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ian Nguyen | Dev, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| James Inger | Engineer, Cloud Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jason Weinstein | SVP, IT Architecture | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Javier Pacheco | Admin, Cloud Systems | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jayden Fuqua.PH | Contract, Agency Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jayden Fuqua | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jeff Bair | Tech Lead, Systems | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jeff TeHennepe.PH | Dir, BI | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jen Solima.PH | Dev, Development 1 | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jessica Lopez | Analyst, Program SB | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| John Carpenter | Architect, Cloud Services | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| John Fellers.PH | Engineer, Systems Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| John Manning | VP, Development | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jordan Evatt.PH | Dev, Development Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Joshua Davies.PH | Dev, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Justin Smith | Engineer, Systems Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Justin Trandel | Analyst, Compensation Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kathy Elskamp | Dir, Software Prdct Mgmt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kirsten Sutter | Writer, Bus Dev Strategy | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| LaToya Gibson | Dir, Learning & Dvlpmnt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lauren Korosa.PH | Analyst, Bus Intllgnce Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lizbeth Cedillo.PH | Analyst, QA Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Loren Daniel | Spec, Learning & Dev Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Louis Murphy | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Luke.Johnson.PH | Dev, Development Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mark Layne.PH | Dir, Infra Systems | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mark Miner | ZZZA – Other | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Matthew.Whipple.PH | Engineer, Network Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Meghan Ward | Dir, Software Prdct Mgmt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Michael Graham.PH | Analyst, BI Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Michael Granillo.PH | Analyst, BI Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Michael Price | Dev, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mike Ernst.PH | Analyst, Bus Intllgnce Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Naomi Hill | Spec, Learning & Dvlpmnt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nate Kostrba | Dir, Cloud Services | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nathan.Brewer.PH | Engineer, Network Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nicole.Lina.PH | Developer Sr, PHiXiT | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Noah Lackey | Dev, Development 1 | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ray Rojas | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ray Rojas | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Redford Ferreras | Admin, Cloud Systems | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rhea Huffman.PH | Dev, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rick Sellers | Admin, Database Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Robert Baltimore | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rocky Assad.PH | Dev, Development Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ryan.Brewer.PH | Developer Sr, PHiXiT | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sabine Lacroix | Analyst, Compensation | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sakshi Mude | Dev, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sarah Roschitz | Mgr, Growth Enablement | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Seema Harshan.PH | Analyst, QA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Shayla Davis | VP, Org Development | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Snigdha Venkatramolla | Analyst, Qlty Assurnce | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Spencer Bloxham | AVP, Account Development | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Swapna Giripragada.PH | Analyst, QA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Talend User | IT Test Account | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Tim Stoffel.PH | Analyst, QA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Todd Amicon | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Tom Landskron | Dev, Bus Intelligence Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Tom Williams | Dev, Development 1 | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Vaughn Halsey.PH | Engineer, SAMM Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Warren Russell.PH | Dir, Bus Intelligence | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Wesley.Whitaker.PH | Engineer, Network Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Will Daniel.PH | Mgr, BI | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Yana James | Mgr, Talent Analytics | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Zia Ullah.PH | Manager, QA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
 
 ## IT
 
 | Name | Role | Email |
 |------|------|-------|
-| Adam Twitty | Engineer, Software Sec Sr | Adam.Twitty@PremiseHealth.com |
-| Adriana Alves | Instrctr, Grp Exrcse Clss | Adriana.Alves@PremiseHealth.com |
-| Adriana Scabilloni | Mgr, Fitness Center | Adriana.Scabilloni@PremiseHealth.com |
-| Aicha Elkadiri-Bensaid | Instrctr, Grp Exrcse Clss | Aicha.Elkadiri@PremiseHealth.com |
-| Aishwarya Ronad | ZZZA – Corporate | Aishwarya.Ronad@PremiseHealth.com |
-| Al Mayo.PH | Developer 2, PHiXiT | Al.Mayo@PremiseHealth.com |
-| Alaina Muszynski | Supv, Fitness Center | Alaina.Muszynski@PremiseHealth.com |
-| Alex Magness.PH | Engineer, IT Collaboratio | Alex.Magness.PH@PremiseHealth.com |
-| Alex Pentecost.PH | Analyst, IT Scrty Ops Sr | Alex.Pentecost@premisehealth.com |
-| Alex Pentecost | Analyst, IT Scrty Ops Sr | Alex.Pentecost@PremiseHealth.com |
-| Alexandra Burghdoff | Spec, Talent Sourcing | Alexandra.Burghdoff@PremiseHealth.com |
-| Alexandria Falato | Trainer, Fitness | Alexandria.Falato@PremiseHealth.com |
-| Alexis Charrette | Supv, Sourcing | Alexis.Charrette@PremiseHealth.com |
-| Alexis Tallent.PH | Tester, PEN Sr. | Alexis.Tallent@premisehealth.com |
-| Alexis Tallent | Tester, PEN Sr. | Alexis.Tallent@PremiseHealth.com |
-| Allie Le | Instrctr, Grp Exrcse Clss | Allie.Le@PremiseHealth.com |
-| Alysha Brice | Mgr, Member Services | Alysha.Brice@PremiseHealth.com |
-| Amanda Evans | Instrctr, Grp Exrcse Clss | Amanda.Evans@PremiseHealth.com |
-| Amber Lankford | Spec, Fitness Virtual Sr. | Amber.Lankford@PremiseHealth.com |
-| Amie Deak | ZZZA – Corporate | Amie.Deak@PremiseHealth.com |
-| Amy Brueckl | Supv, Fitness Center | Amy.Brueckl@PremiseHealth.com |
-| Amy Hutcheson | Instrctr, Grp Exrcse Clss | Amy.Hutcheson@PremiseHealth.com |
-| Andrea Grammer | Supv, Sourcing | Andrea.Grammer@PremiseHealth.com |
-| Andrew Williams | Spec, Fitness | Andrew.Williams@PremiseHealth.com |
-| Andy Oestrick | Instrctr, Grp Exrcse Clss | Andy.Oestrick@PremiseHealth.com |
-| Andy Wooldridge | Mgr, Fitness Center | Andy.Wooldridge@PremiseHealth.com |
-| Anita Perkins | Instrctr, Grp Exrcse Clss | Anita.Perkins@PremiseHealth.com |
-| Anjali Hendrickson | Instrctr, Grp Exrcse Clss | Anjali.Hendrickson@PremiseHealth.com |
-| Anna Brodnik | Spec, Fitness | Anna.Brodnik@PremiseHealth.com |
-| Anna Pleso | Spec, Fitness Sr | Anna.Pleso@PremiseHealth.com |
-| Anne Sasso | Wellness Coordinator |  |
-| Antonio Jerkins | Trainer, Fitness | Antonio.Jerkins@PremiseHealth.com |
-| Antwan Rogers | Spec, Fitness Sr | Antwan.Rogers@PremiseHealth.com |
-| April Glasscock | Advisor, TA | April.Glasscock@PremiseHealth.com |
-| Ashley Davis | Recruiter | Ashley.Davis@PremiseHealth.com |
-| Ashley DeVlieger | Dir, Benefits | Ashley.DeVlieger@PremiseHealth.com |
-| Ashley Onstott | Mgr, Fitness Center | Ashley.Onstott@PremiseHealth.com |
-| Austin Duncan | ZZZA – Corporate | Austin.Duncan@PremiseHealth.com |
-| Bash Sule | Spec, Fitness | Bash.Sule@PremiseHealth.com |
-| Ben Rocher | Mgr, Fitness Center | Ben.Rocher@PremiseHealth.com |
-| Ben Samuel.PH | ZZZA – Corporate | Ben.Samuel@PremiseHealth.com |
-| Ben Samuel | Analyst, IT Access Mgmt | Ben.Samuel@PremiseHealth.com |
-| Beth Stephens | Admin Assistant, Field | Beth.Stephens@PremiseHealth.com |
-| Bhavana Sheshadri | ZZZA – Corporate | Bhavana.Sheshadri@PremiseHealth.com |
-| Bob Culver | Mgr, Fitness Center | Bob.Culver@PremiseHealth.com |
-| Boston Frazier | Spec, Fitness | Boston.Frazier@PremiseHealth.com |
-| Brad Hayes.ph | Engineer, IT Security | Brad.Hayes@premisehealth.com |
-| Braden Henson | Spec, Fitness | Braden.Henson@PremiseHealth.com |
-| Brandon Dycus | Mgr, IT GRC | Brandon.Dycus@PremiseHealth.com |
-| Brandon McKnight | Analyst, IT GRC Sr. | Brandon.McKnight@PremiseHealth.com |
-| Brandon Sanders.PH | Engineer, IT Security | Brandon.Sanders@PremiseHealth.com |
-| Brandon Sanders | Engineer, Access Mgmt Sr. | Brandon.Sanders@PremiseHealth.com |
-| Brandon Taylor.PH | Tester, PEN Jr. | Brandon.Taylor@premisehealth.com |
-| Brandon Taylor | Tester, PEN Assoc | Brandon.Taylor@PremiseHealth.com |
-| Brett Teacher | ZZZA – Corporate | Brett.Teacher@PremiseHealth.com |
-| Brian Hotaling | Architect, Enterprise Sr. | Brian.Hotaling@premisehealth.com |
-| Briana Roehling | Instrctr, Grp Exrcs Vrtl | Briana.Roehling@PremiseHealth.com |
-| Bridgit Shoop | Instrctr, Grp Exrcse Clss | Bridgit.Shoop@PremiseHealth.com |
-| Brooke Nigl | Fitness Center Supervisor | Brooke.Nigl@PremiseHealth.com |
-| Brooke Vrieze | Physician Recruiter | Brooke.Vrieze@PremiseHealth.com |
-| Bryce Berry | Spec, Fitness Sr | Bryce.Berry@PremiseHealth.com |
-| Caitlin Borsini | Instrctr, Grp Exrcs Vrtl | Caitlin.Borsini@PremiseHealth.com |
-| Caitlin Simundza | Mgr, Fitness Center | Caitlin.Simundza@PremiseHealth.com |
-| Caitlin Sullivan | Mgr, Fitness Center Multi | Caitlin.Sullivan@PremiseHealth.com |
-| Calvin Atkins | Spec, Fitness | Calvin.Atkins@PremiseHealth.com |
-| Cameron Haan.PH | Engineer, IT Access Mgmt | Cameron.Haan@premisehealth.com |
-| Cameron Haan | Engineer, Access Mgmt Sr. | Cameron.Haan@PremiseHealth.com |
-| Cammie Todd | Scorekeeper | Cammie.Todd@PremiseHealth.com |
-| Carlie Robertson | Supv, Wellness Coach | Carlie.Robertson@PremiseHealth.com |
-| Carly Whitson | Spec, Talent Sourcing | Carly.Whitson@PremiseHealth.com |
-| Casie Kempke | Spec, Fitness | Casie.Kempke@PremiseHealth.com |
-| Cassandra McCarty | Mgr, Fitness Center | Cassandra.McCarty@PremiseHealth.com |
-| Cecelia Cordera | Instrctr, Grp Exrcse Clss | Cecelia.Cordera@PremiseHealth.com |
-| Chasity Tharpe | Spec, Physician Sourcing | Chasity.Tharpe@PremiseHealth.com |
-| Cher Chambers | Physician Recruiter | Cher.Chambers@PremiseHealth.com |
-| Cheri Jacobs | Analyst, IT GRC Sr. | Cheri.Jacobs@PremiseHealth.com |
-| Chris Scott | Tester, PEN Sr. | Chris.Scott@PremiseHealth.com |
-| Chrissie Shaw | Mgr, Fitness Center Multi | Chrissie.Shaw@PremiseHealth.com |
-| Christian Jones | Dir, IT GRC | Christian.Jones@PremiseHealth.com |
-| Christine Lawrence | Advisor, TA | Christine.Lawrence@PremiseHealth.com |
-| Cindy Hopkinson | Health Fitness Mgr SR | Cindy.Hopkinson@PremiseHealth.com |
-| Claudia Ramirez | Instrctr, Grp Exrcs Vrtl | Claudia.Ramirez@PremiseHealth.com |
-| Cody Cates | Tester, PEN Assoc | Cody.Cates@PremiseHealth.com |
-| Cody Jones.PH | Dev, PHiXiT 1 | Cody.Jones@PremiseHealth.com |
-| Colleen Smith | Advisor, TA | Colleen.Smith@PremiseHealth.com |
-| Courtney Bush.PH | Architect, PHiXiT | Courtney.Bush@PremiseHealth.com |
-| Cristian Rodriguez.PH | Analyst, IT Access Mgmt | Cristian.Rodriguez@premisehealth.com |
-| Cristian Rodriguez | Analyst, IT Access Mgmt | Cristian.Rodriguez@PremiseHealth.com |
-| Da-Shanda Burton | Instrctr, Grp Exrcs Vrtl | Da.Shanda.Burton@PremiseHealth.com |
-| Dana Ryan | Mgr, Fitness Center | Dana.Ryan@PremiseHealth.com |
-| Danielle Dungen | Instrctr, Grp Exrcse Clss | Danielle.Dungen@PremiseHealth.com |
-| Danielle Welling | Supv, Fitness Center | Danielle.Welling@PremiseHealth.com |
-| Darryl Fowlkes | Spec, Fitness | Darryl.Fowlkes@PremiseHealth.com |
-| Dave Hoogsteen | VP, Talent Acquisition | Dave.Hoogsteen@PremiseHealth.com |
-| Dave Muehling | VP, IT Security | Dave.Muehling@PremiseHealth.com |
-| David Price | Engineer, IT Scrty Ops Sr | David.Price@PremiseHealth.com |
-| David VanderWoude | Mgr, IT Security Ops | David.VanderWoude@PremiseHealth.com |
-| Dee Cliatt | Spec, Fitness Virtual | Dee.Cliatt@PremiseHealth.com |
-| Delaney Stone-Kerr | Coord, Wellness Sr | Delaney.StoneKerr@PremiseHealth.com |
-| Dennis McMinn | Trainer, Fitness | Dennis.McMinn@PremiseHealth.com |
-| Devon White | Spec, Talent Sourcing | Devon.White@PremiseHealth.com |
-| Diana Crutchfield | Admin Assistant, Field | Diana.Crutchfield@PremiseHealth.com |
-| Dianne Johnson | Instrctr, Grp Exrcse Clss | Dianne.R.Johnson@premisehealth.com |
-| Diyego Chavez | Spec, Fitness | Diyego.Chavez@PremiseHealth.com |
-| Doryn Wolf | Trainer, Fitness | Doryn.Wolf@PremiseHealth.com |
-| Duclaire Tamotsop | Analyst, IT Security Ops | Duclaire.Tamotsop@premisehealth.com |
-| Duclaire Tamotsop | Analyst, IT Security Ops | Duclaire.Tamotsop@PremiseHealth.com |
-| Dylan Jacoby | Mgr, IT GRC | Dylan.Jacoby@PremiseHealth.com |
-| Ed Barragan | ZZZA - Corporate | Ed.Barragan@PremiseHealth.com |
-| Edwin Roberson | Mgr, Talent Acquisition | Edwin.Roberson@PremiseHealth.com |
-| Elijah Salters | Spec, Fitness | Elijah.Salters@PremiseHealth.com |
-| Elisha Quillen Smith | Mgr, Fitness Center | Elisha.Quillen.Smith@PremiseHealth.com |
-| Elizabeth Acuna | Advisor, TA | Elizabeth.Acuna@PremiseHealth.com |
-| Elizabeth Helm | Trainer, Fitness | Elizabeth.Helm@PremiseHealth.com |
-| Emily Greco | Spec, Physician Sourcing | Emily.Greco@PremiseHealth.com |
-| Emily McLaren | Mgr, Fitness Center | Emily.McLaren@PremiseHealth.com |
-| Emily Perkins | Instrctr, Grp Exrcse Clss | Emily.Perkins@PremiseHealth.com |
-| Emily Swarm | Recruiter | Emily.Swarm@PremiseHealth.com |
-| Endrina Sullivan | Instrctr, Grp Exrcse Clss | Endrina.Sullivan@PremiseHealth.com |
-| Erica Hicks | Trainer, Fitness | Erica.Angeline@PremiseHealth.com |
-| Erika Webb | Occupational Health Nurse | Erika.Webb@PremiseHealth.com |
-| Erin King | Admin Assistant, Field | Erin.King@PremiseHealth.com |
-| Erin Rickman | Mgr, Digital Wellness | Erin.Rickman@PremiseHealth.com |
-| Eugenio Cilento.ph | Tester, PEN Jr. | Eugenio.Cilento@premisehealth.com |
-| Eugenio Cilento | Engineer, IT Security Ops | Eugenio.Cilento@PremiseHealth.com |
-| Evan Ellacott | ZZZA – Intern | Evan.Ellacott@PremiseHealth.com |
-| Evelyn Cronnon | Engineer, Cloud | Evelyn.Cronnon@premisehealth.com |
-| Evelyn Cronnon | Engineer, Cloud | Evelyn.Cronnon@PremiseHealth.com |
-| Gabriel Manjarrez | Spec, Fitness | Gabriel.Manjarrez@PremiseHealth.com |
-| Gabrielle Dauntain | Spec, Fitness | Gabrielle.Dauntain@PremiseHealth.com |
-| Geronimo Rios | Supv, Recreation | Geronimo.Rios@PremiseHealth.com |
-| Ginger Cox | Trainer, Fitness | Ginger.Cox@PremiseHealth.com |
-| Gorman Houston | Trainer, Fitness | Gorman.Houston@PremiseHealth.com |
-| Griselle Rodriguez Ramos | Instrctr, Grp Exrcs Vrtl | Griselle.Ramos@PremiseHealth.com |
-| Haden McWhorter | Chief Information Officer | Haden.McWhorter@PremiseHealth.com |
-| Heather Gonzales | Coord, eHS Recruitment | hgonzales@ehealthscreenings.com |
-| Heidi Cerosky | Spec, Fitness | Heidi.Cerosky@PremiseHealth.com |
-| Helene Teeters | Spec, Talent Sourcing | Helene.Teeters@PremiseHealth.com |
-| Holly O'Neill | Operations Specialist | Holly.ONeill@PremiseHealth.com |
-| Hugh Ford | Spec, Property Planner | Hugh.Ford@PremiseHealth.com |
-| Irma Rios | Scorekeeper | Irma.Rios@PremiseHealth.com |
-| Israel Santillan | Spec, Recreation | Israel.Santillan@PremiseHealth.com |
-| Jackie Fuccillo | Prgrm Mgr, Benefits | Jackie.Fuccillo@PremiseHealth.com |
-| Jacob Boling | Trainer, Fitness | Jacob.Boling@PremiseHealth.com |
-| Jacob Guilliams | Spec, Talent Sourcing | Jacob.Guilliams@PremiseHealth.com |
-| James Bryant | Mgr, Fitness Center | James.Bryant@PremiseHealth.com |
-| James McNichol | Supv, Exrcse Physiologist | James.McNichol@PremiseHealth.com |
-| Jamie Bailey | Instrctr, Grp Exrcse Clss | Jamie.Bailey@PremiseHealth.com |
-| Janae Gray | Spec, Fitness Sr | Janae.Gray@PremiseHealth.com |
-| Jarad.Mack.PH | Engineer, Desktop | jarad.mack@premisehealth.com |
-| Jarad Mack | Analyst, IT Access Mgmt | Jarad.Mack@PremiseHealth.com |
-| Jasmine Hardman | Wellness Coach, Field | Jasmine.Hardman@PremiseHealth.com |
-| Jasmine Manuel-McCorkle | Spec, Fitness Sr | Jasmine.McCorkle@PremiseHealth.com |
-| Jay Rolando | Prgrm Mgr, Physical Sec | Jay.Rolando@PremiseHealth.com |
-| Jay Rolando | Prgrm Mgr, Physical Sec | Jay.Rolando@PremiseHealth.com |
-| JD Meek.PH | Engineer Sr, IT General | JD.Meek@PremiseHealth.com |
-| JD Meek | Engineer, IT Scrty Ops Sr | JD.Meek@PremiseHealth.com |
-| Jeannette Schuler | Instrctr, Grp Exrcse Clss | Jeannette.Schuler@PremiseHealth.com |
-| Jeff Ligon | Mgr, Talent Acquisition | Jeff.Ligon@PremiseHealth.com |
-| Jenna Glyder | Group Exercise Class Instructor | Jenna.Glyder@PremiseHealth.com |
-| Jenni Teaters | Mgr, Recruitmnt Marketing | Jenni.Teaters@PremiseHealth.com |
-| Jennifer Erwin | Admin, Benefits | Jennifer.Erwin@premisehealth.com |
-| Jennifer Horvath | AVP, Talent Acquisition | Jennifer.Horvath@PremiseHealth.com |
-| Jennifer Robins | Instrctr, Grp Exrcse Clss | Jennifer.Robins@PremiseHealth.com |
-| Jessica Cravens | Mgr, Fitness Center Multi | Jessica.Cravens@PremiseHealth.com |
-| Jessica Brown | Instrctr, Grp Exrcse Clss | Jessica.E.Brown@PremiseHealth.com |
-| Jessica James Roxby | ZZZA – Fitness Services | Jessica.JamesRoxby@PremiseHealth.com |
-| Jessica Joos | Spec, Fitness Sr | Jessica.Joos@PremiseHealth.com |
-| Jessica Plas | Mgr, Fitness Center | Jessica.Plas@PremiseHealth.com |
-| Jill Graham | Advisor, TA | Jill.Graham@PremiseHealth.com |
-| Jill Seltzer | Instrctr, Grp Exrcse Clss | Jill.Seltzer@PremiseHealth.com |
-| Jillian Scott | Dir, IT GRC | Jillian.Scott@PremiseHealth.com |
-| Jim Hofstee.PH | Director, Information Security Systems | Jim.Hofstee@PremiseHealth.com |
-| Jim Hofstee | AVP, IT Security | Jim.Hofstee@PremiseHealth.com |
-| Jim Tarwater | VP, IT Partnerships | Jim.Tarwater@PremiseHealth.com |
-| Jim Tarwater | VP, Data Integration | Jim.Tarwater@PremiseHealth.com |
-| Jo Munoz | Advisor, TA | Jo.Munoz@PremiseHealth.com |
-| Joanna Jo | Admin Assistant, Field | Joanna.Jo@PremiseHealth.com |
-| Jody Graham | Fitness Center Manager | Jody.Graham@PremiseHealth.com |
-| Joe Balderas | Supv, Fitness Center | Joe.Balderas@PremiseHealth.com |
-| Joel Wright | Health Fitness Specialist | Joel.Wright@PremiseHealth.com |
-| Joey Johnson | Chief Info Sec Officer | Joey.Johnson@PremiseHealth.com |
-| Joey Mullins | Spec, Fitness Sr | Joey.Mullins@PremiseHealth.com |
-| Johnny Testy1 | Temp Test User | Johnny.Testy1@PremiseHealth.com |
-| Johnny Testy2 | Temp Test User | Johnny.Testy2@PremiseHealth.com |
-| Johnny Testy3 | Temp Test User | johnny.testy3@premisehealth.com |
-| Johnny Testy6 | Temp Test User | Johnny.Testy6@PremiseHealth.com |
-| Johnny Testy7 | Temp Test User | Johnny.Testy7@PremiseHealth.com |
-| Jordimar Arriaga | Spec, Fitness | Jordimar.Arriaga@PremiseHealth.com |
-| Joseph Chapman | Spec, Fitness Sr | Joseph.Chapman@PremiseHealth.com |
-| Josh Paveglio | Scorekeeper | Josh.Paveglio@PremiseHealth.com |
-| Josh Peregrino | Spec, Fitness | Josh.Peregrino@PremiseHealth.com |
-| Julie Carney | Advisor, TA | Julie.Carney@PremiseHealth.com |
-| Julie Fullerton | Group Exercise Class Inst | Julie.Fullerton@PremiseHealth.com |
-| Julio Cortes | Trainer, Fitness | Julio.Cortes@PremiseHealth.com |
-| Justin Groff.ph |  | Justin.Groff@premisehealth.com |
-| Justin Groff | Engineer, IT Access Mgmt | Justin.Groff@PremiseHealth.com |
-| Justin Williams | Supv, Fitness Center | Justin.Williams@PremiseHealth.com |
-| Kaitlyn Vaillancourt | Spec, Talent Sourcing | Kaitlyn.Vaillancourt@PremiseHealth.com |
-| Karissa Newman | ZZZA – Corporate | Karissa.Newman@PremiseHealth.com |
-| Karon Ford.PH | Engineer, Access Mgmt Sr. | Karon.Ford@premisehealth.com |
-| Karon Ford | Engineer, Access Mgmt Sr. | Karon.Ford@PremiseHealth.com |
-| Katherine Illescas | Group Exercise Class Inst | Katherine.Illescas@PremiseHealth.com |
-| Katie Britt | Instrctr, Grp Exrcse Clss | Katie.Britt@PremiseHealth.com |
-| Kaye Kass | Instrctr, Grp Exrcse Clss | Kaye.Kass@PremiseHealth.com |
-| Kelley Langendoerfer | Coord, Operations | Kelley.Langendoerfer@PremiseHealth.com |
-| Kelseia Hertzog | Instrctr, Grp Exrcse Clss | Kelseia.Hertzog@premisehealth.com |
-| Ken Hurren | Mgr, Fitness Center | Ken.Hurren@PremiseHealth.com |
-| Kennedy Soyk | Spec, Fitness | Kennedy.Soyk@PremiseHealth.com |
-| Kerri Jokala | Instrctr, Grp Exrcse Clss | Kerri.Jokala@PremiseHealth.com |
-| Kimberly Carroll | ZZZA – Corporate | Kimberly.Carroll@PremiseHealth.com |
-| Kolby Vestal | Spec, Fitness | Kolby.Vestal@PremiseHealth.com |
-| Kristine Kim | Admin Assistant Corporate | Kristine.Kim@PremiseHealth.com |
-| Kristyn Gibson | Advisor, TA | Kristyn.Gibson@PremiseHealth.com |
-| Kyle Drennen | Analyst, IT GRC | Kyle.Drennen@PremiseHealth.com |
-| Landon Stubblefield.PH | Dir, IT Collab & Commun | Landon.Stubblefield.PH@onsitehc.onmicrosoft.com |
-| Laqueta Ladson | Instrctr, Grp Exrcse Clss | Laqueta.Ladson@PremiseHealth.com |
-| Larry Peck.PH | Manager, IT Sec | Larry.Peck@PremiseHealth.com |
-| Larry Savidge | Analyst, IT Scrty Ops Sr | Larry.Savidge@premisehealth.com |
-| Larry Savidge | Analyst, IT Scrty Ops Sr | Larry.Savidge@PremiseHealth.com |
-| Laura Harrison | Mgr, IT GRC | Laura.Harrison@PremiseHealth.com |
-| Laura Steele | Mgr, Talent Acquisition | Laura.Steele@PremiseHealth.com |
-| Lauren Keenan.PH | Analyst, IT Access Mgmt | Lauren.Keenan@PremiseHealth.com |
-| Lauren Keenan | Team Lead, IT Access Mgmt | Lauren.Keenan@PremiseHealth.com |
-| Lauren Nealy | AVP, Talent Acquisition | Lauren.Nealy@PremiseHealth.com |
-| Lauren Rogers.PH | Mgr, IT Security | Lauren.Rogers@PremiseHealth.com |
-| Lauren Rogers | Dir, IT Security Ops | Lauren.Rogers@PremiseHealth.com |
-| Laurie Kay | Instrctr, Grp Exrcse Clss | Laurie.Kay@PremiseHealth.com |
-| Leah Martin | Admin Assistant, Field | Leah.Martin@PremiseHealth.com |
-| Leah Shea | Trainer, Fitness | Leah.Shea@PremiseHealth.com |
-| Leslie Gannon | Dir, Digital Wellness | Leslie.Gannon@PremiseHealth.com |
-| Leslie Sexton | Mgr, Fitness Center | Leslie.Sexton@PremiseHealth.com |
-| Lewis Alexander.PH | Mgr, IT Security Ops | Lewis.Alexander@PremiseHealth.com |
-| Lewis Alexander | Mgr, IT Security Ops | Lewis.Alexander@PremiseHealth.com |
-| Libby Gayle | Instrctr, Grp Exrcse Clss | Libby.Gayle@premisehealth.com |
-| Lindsay Aur | Instrctr, Grp Exrcse Clss | Lindsay.Aur@PremiseHealth.com |
-| Lionell Pate | Group Exercise Class Inst | Lionell.Pate@PremiseHealth.com |
-| Lisa Duncan | SVP, Ent. Transformation | Lisa.Duncan@PremiseHealth.com |
-| Lisa.Michinski.PH | Engineer, IT Security | Lisa.Michinski@premisehealth.com |
-| Lisa Zirman | Wellness Coach, Field | Lisa.Zirman@PremiseHealth.com |
-| Liz Gorski | Analyst, IT Security Ops | Liz.Gorski@PremiseHealth.com |
-| Loly Labhart | Advisor, TA | Loly.Labhart@PremiseHealth.com |
-| Lorelle Santiago Jordan | Exercise Physiologist | Lorelle.SantiagoJordan@PremiseHealth.com |
-| Lori Book | Coord, Care RN VPC | Lori.Book@PremiseHealth.com |
-| Lydia Vizmeg | Instrctr, Grp Exrcse Clss | Lydia.Vizmeg@PremiseHealth.com |
-| Lydia Weinberg | Spec, Fitness | Lydia.Weinberg@PremiseHealth.com |
-| Macarena Villarroel | Instrctr, Grp Exrcse Clss | Macarena.Villarroel@PremiseHealth.com |
-| Maleah Flynn | Advisor, TA | Maleah.Flynn@PremiseHealth.com |
-| Marin Koebert | Group Exercise Class Inst | Marin.Koebert@PremiseHealth.com |
-| Marissa Carlson | Mgr, Fitness Center | Marissa.Carlson@PremiseHealth.com |
-| Mark Mirano | Trainer, Fitness | Mark.Mirano@PremiseHealth.com |
-| Marti Ewing | Instrctr, Grp Exrcse Clss | Marti.Ewing@PremiseHealth.com |
-| Martin Otto | Mgr, Talent Acquisition | Martin.Otto@PremiseHealth.com |
-| Mary Faulkner | ZZZA – Corporate | Mary.Faulkner@PremiseHealth.com |
-| Mary Kiley | Spec, Fitness | Mary.Kiley@PremiseHealth.com |
-| Mary Veracco | Spec, Talent Sourcing | Mary.Veracco@PremiseHealth.com |
-| Maryann Quinn | Trainer, Fitness | Maryann.Quinn@PremiseHealth.com |
-| Mathew Diaz-Buil | Exercise Physiologist | Mathew.DiazBuil@PremiseHealth.com |
-| Matt Pierce | Analyst, IT GRC Sr. | Matt.Pierce@PremiseHealth.com |
-| Matt Watkins | Prgrm Mgr, Military | Matt.Watkins@PremiseHealth.com |
-| Matthew Carroll | Supv, Fitness Center | Matthew.Carroll@PremiseHealth.com |
-| Meena Venkat | Instrctr, Grp Exrcs Vrtl | Meena.Venkat@PremiseHealth.com |
-| Melanie Bohac | Dir, IT GRC | Melanie.Bohac@PremiseHealth.com |
-| Melissa Brown | ZZZA – Corporate | Melissa.A.Brown@PremiseHealth.com |
-| Melissa Pieciak | Instrctr, Grp Exrcse Clss | Melissa.Pieciak@PremiseHealth.com |
-| Melody Garland | Dir, Property & Facility | Melody.Garland@PremiseHealth.com |
-| Melody Tijerina | Trainer, Fitness | Melody.Tijerina@PremiseHealth.com |
-| Meredith Jones | Mgr, Talent Acquisition | Meredith.Jones@PremiseHealth.com |
-| Merrill Dozier | AVP, Operations | Merrill.Dozier@PremiseHealth.com |
-| Mia Mundy | Spec, Talent Sourcing | Mia.Mundy@PremiseHealth.com |
-| Michael Ooms | Spec, Fitness | Michael.Ooms@PremiseHealth.com |
-| Michael Zeller | Architect, IT Security | Michael.Zeller@PremiseHealth.com |
-| Michelle Batliner | Instrctr, Grp Exrcse Clss | Michelle.Batliner@PremiseHealth.com |
-| Michelle Bernstein | Instrctr, Grp Exrcse Clss | Michelle.Bernstein@PremiseHealth.com |
-| Michelle Collings | Trainer, Fitness | Michelle.Collings@PremiseHealth.com |
-| Michelle Faust | Trainer, Fitness | Michelle.Faust@PremiseHealth.com |
-| Mickey Moore | Spec, Fitness | Mickey.Moore@PremiseHealth.com |
-| Mike Fornal.PH | Engineer, Cloud Sr | Mike.Fornal@premisehealth.com |
-| Mike Fornal | Engineer, Cloud Sr | Mike.Fornal@PremiseHealth.com |
-| Milan Vigil | Instrctr, Grp Exrcse Clss | Milan.Vigil@PremiseHealth.com |
-| Moreen Beierlein | AVP, Enterprise Architect | Moreen.Beierlein@PremiseHealth.com |
-| Nadeem Douba | ZZZA – Corporate | Nadeem.Douba@PremiseHealth.com |
-| Naho Shinmura | Instrctr, Grp Exrcs Vrtl | Naho.Shinmura@PremiseHealth.com |
-| Nancy Olson | Instrctr, Grp Exrcse Clss | Nancy.Olson@PremiseHealth.com |
-| Natasha Hunter | Dir, Enterprise Architect | Natasha.Hunter@PremiseHealth.com |
-| Nehemiah Wyant | Spec, Fitness | Nehemiah.Wyant@PremiseHealth.com |
-| Nick Brazelton | ZZZA – Fitness Services | Nick.Brazelton@PremiseHealth.com |
-| Nick Goebel | Analyst, IT Security Ops | Nick.Goebel@premisehealth.com |
-| Nicki Voisine | Spec, Talent Sourcing | Nicki.Voisine@PremiseHealth.com |
-| Nicole Eastman | Instrctr, Grp Exrcse Clss | Nicole.Eastman@PremiseHealth.com |
-| Nicole.Lina.PH | Developer Sr, PHiXiT | Nicole.Lina@premisehealth.com |
-| Nicole Nagasaka | Exercise Physiologist | Nicole.Nagasaka@PremiseHealth.com |
-| Nicole Thomas | Admin Assistant Executive | Nicole.Thomas@PremiseHealth.com |
-| Nikki Strickland | Ergonomics Coach VPC | Nikki.Strickland@PremiseHealth.com |
-| Nneka Smith | Partner, Tlnt Acquisition | Nneka.Smith@PremiseHealth.com |
-| Orlando Prieto | Trainer, Fitness | Orlando.Prieto@PremiseHealth.com |
-| Parul Gala | Wellness Coach, Field | Parul.Gala@sbwell.com |
-| Patricia Pierce | Contract, Coord, Facilities | Patricia.Pierce@PremiseHealth.com |
-| Patty Mitchell-Bayman | Trainer, Fitness | Patty.Bayman@PremiseHealth.com |
-| Paul Neumann | Mgr, Fitness Center | Paul.Neumann@PremiseHealth.com |
-| Payal Shah | Instrctr, Grp Exrcse Clss | Payal.N.Shah@PremiseHealth.com |
-| Peach Freeman | Instrctr, Grp Exrcse Clss | Peach.Freeman@PremiseHealth.com |
-| Praveen Gupta | ZZZA - Corporate | Praveen.Gupta@premisehealth.com |
-| Praveen Gupta | ZZZA – Corporate | Praveen.Gupta@PremiseHealth.com |
-| Preston Baggerly | Mgr, Fitness Center | Preston.Baggerly@PremiseHealth.com |
-| Rachel Parnell | VP, IT Security | Rachel.Parnell@PremiseHealth.com |
-| Ray Arceneaux | Project Mgr, Property | Ray.Arceneaux@PremiseHealth.com |
-| Rebecca Lesley-Paulk | Instrctr, Grp Exrcse Clss | Rebecca.LesleyPaulk@PremiseHealth.com |
-| Rebekah Venable | Physician Assistant | Rebekah.Venable@PremiseHealth.com |
-| Rich Kokott | Supv, Fitness Center | Rich.Kokott@PremiseHealth.com |
-| Rick Forristall | ZZZA – Corporate | Rick.Forristall@PremiseHealth.com |
-| Rick Pitts | Recruiter eHS | rpitts@ehealthscreenings.com |
-| Riley Callard | Spec, Fitness | Riley.Callard@PremiseHealth.com |
-| Risa Snapp | Mgr, Fitness Center Multi | Risa.Snapp@PremiseHealth.com |
-| Rob Gruber | Supv, Fitness Center | Rob.Gruber@PremiseHealth.com |
-| Robin Hurst.PH | Analyst, Access Mgmt Sr. | Robin.Hurst@premisehealth.com |
-| Roland Blandon | ZZZA – Corporate | Roland.Blandon@PremiseHealth.com |
-| Ronnie Sipes | Coord, Facilities Sr. | Ronnie.Sipes@PremiseHealth.com |
-| Ryan.Brewer.PH | Developer Sr, PHiXiT | Ryan.Brewer@PremiseHealth.com |
-| Sahar Blackman | Mgr, Talent Acquisition | Sahar.Blackman@PremiseHealth.com |
-| Samantha Keltos | Trainer, Fitness | Samantha.Keltos@PremiseHealth.com |
-| Samantha McCulloch | Trainer, Fitness | samantha.McCulloch@premisehealth.com |
-| Sandy Gross | Instrctr, Grp Exrcse Clss | Sandy.Gross@PremiseHealth.com |
-| Sarah Danner | Instrctr, Grp Exrcse Clss | Sarah.Danner@PremiseHealth.com |
-| Sarah Jacobs | Spec, Talent Sourcing | Sarah.Jacobs@PremiseHealth.com |
-| Sarah K. Clark | Mgr, Fitness Center | Sarah.K.Clark@PremiseHealth.com |
-| Sarah Murchison | Advisor, TA | Sarah.Murchison@PremiseHealth.com |
-| Savannah Heithcock | ZZZA – Corporate | Savannah.Heithcock@PremiseHealth.com |
-| Savina Ramos | Instrctr, Grp Exrcse Clss | Savina.Ramos@PremiseHealth.com |
-| Scott Shearer | Supv, Fitness Center | Scott.Shearer@PremiseHealth.com |
-| Sean Frost | Trainer, Fitness | Sean.Frost@PremiseHealth.com |
-| Shalini Akula | ZZZA – Corporate | Shalini.Akula@PremiseHealth.com |
-| Sheila Harrell | Coord, Wellness | Sheila.Harrell@PremiseHealth.com |
-| Shermarco Elem | Instrctr, Grp Exrcse Clss | Shermarco.Elem@PremiseHealth.com |
-| Sherri Marshall | Instrctr, Grp Exrcs Vrtl | Sherri.Marshall@PremiseHealth.com |
-| Sionna Lyda | ZZZA – Corporate | Sionna.Lyda@PremiseHealth.com |
-| Staci Moseley | Advisor, TA | Staci.Moseley@PremiseHealth.com |
-| Stephen AlSheikhli | Instrctr, Grp Exrcs Vrtl | Stephen.AlSheikhli@PremiseHealth.com |
-| Steve Lodholz | SVP, IT Security | Steve.Lodholz@PremiseHealth.com |
-| Steve Ross | Engineer, IT Scrty Ops Sr | Steve.Ross@PremiseHealth.com |
-| Steven Cardwell | VP, Benefits & Wellbeing | Steven.Cardwell@PremiseHealth.com |
-| Steven Zepeda | Spec, Fitness | Steven.Zepeda@PremiseHealth.com |
-| Sue Brown | Instrctr, Grp Exrcs Vrtl | Sue.Brown@PremiseHealth.com |
-| Suneetha Golla.PH | Mgr, IT Access Mgmt | Suneetha.Golla@premisehealth.com |
-| Suneetha Golla | Dir, IT Security | Suneetha.Golla@PremiseHealth.com |
-| Susan Bloomberg | Prgrm Mgr, Wellness | Susan.Bloomberg@PremiseHealth.com |
-| Susan Casassa | Mgr, Fitness Center | Susan.Casassa@PremiseHealth.com |
-| Susan Elwell | Spec, Fitness | Susan.Elwell@PremiseHealth.com |
-| Susan Neumann | Instrctr, Grp Exrcse Clss | Susan.Neumann@PremiseHealth.com |
-| SVC-P-Airtame |  | SVC-P-Airtame@premisehealth.com |
-| API-AZURE |  | SVC-P-API-AZURE@premisehealth.com |
-| Certsvc |  |  |
-| SVC-P-EHS |  | SVC-P-EHS@premisehealth.com |
-| SVC-P-EngOpsO365 |  | SVC-P-EngOpsO365@premisehealth.com |
-| GitLabJenkinsbot |  |  |
-| SVC-P-OnbrdO365 |  | SVC-P-OnbrdO365@premisehealth.com |
-| PIPScanner |  | SVC-P-PIPScanner@PremiseHealth.com |
-| Appreciation and Recognition |  | SVC-P-Praise@PremiseHealth.com |
-| SVC-P-Proofpoint |  | SVC-P-Proofpoint@premisehealth.com |
-| SVC-P-QuestODM |  | SVC-P-QuestODM@premisehealth.com |
-| Sydney Raley | Mgr, Admin Services | Sydney.Raley@PremiseHealth.com |
-| Sydney Weinstein | Analyst, Business Assoc | Sydney.Weinstein@PremiseHealth.com |
-| Talend User | IT Test Account | Talend.User@PremiseHealth.com |
-| Talibah Fogel | Admin Asst/field | Talibah.Fogel@PremiseHealth.com |
-| Tanya Gould | Instrctr, Grp Exrcse Clss | Tanya.Gould@PremiseHealth.com |
-| Taren Bowen | Spec, Talent Sourcing | Taren.Bowen@PremiseHealth.com |
-| Terrence Friend | Spec, Fitness | Terrence.Friend@PremiseHealth.com |
-| Tess Roux | Trainer, Fitness | Tess.Roux@PremiseHealth.com |
-| Theresa Allen | Supv, Fitness Center | Theresa.Allen@PremiseHealth.com |
-| Tia Williams | Spec, Fitness | Tia.Williams@PremiseHealth.com |
-| Tianna Ryan.PH | Analyst, IT Access Mgmt | Tianna.Ryan@premisehealth.com |
-| Tianna Ryan | Analyst, IT Access Mgmt | Tianna.Ryan@PremiseHealth.com |
-| Tracy Evans | Instrctr, Grp Exrcse Clss | Tracy.R.Evans@PremiseHealth.com |
-| Travis Ezell.PH | Engineer, IT Collaboratio | Travis.Ezell.PH@PremiseHealth.com |
-| Travis Slone | Analyst, IT Scrty Ops Sr | Travis.Slone@PremiseHealth.com |
-| Varanda Bell | ZZZA – Corporate | Varanda.Bell@premisehealth.com |
-| Vianica Warren | Instrctr, Grp Exrcse Clss | Vianica.Warren@PremiseHealth.com |
-| Vicki Renda | Supv, Fitness Center | Vicki.Renda@PremiseHealth.com |
-| Victoria Alexander | Spec, Fitness Sr | Victoria.Alexander@PremiseHealth.com |
-| Victoria De La Hoya | Spec, Fitness | Victoria.DeLaHoya@PremiseHealth.com |
-| Vince Sosa | Exercise Physiologist | Vince.Sosa@PremiseHealth.com |
-| Vince Zager | Group Exercise Class Inst | Vince.Zager@PremiseHealth.com |
-| Wade Smyth | ZZZA – Corporate | Wade.Smith@PremiseHealth.com |
-| Wednesdee Canale | Mgr, Wellness Program | Wednesdee.Canale@PremiseHealth.com |
-| Wendy Johnson | Spec, Talent Sourcing | Wendy.Johnson@PremiseHealth.com |
-| William Dawson | Instrctr, Grp Exrcse Clss | William.Dawson@PremiseHealth.com |
-| William Pettus.PH | ZZZA - Corporate | William.Pettus@premisehealth.com |
-| William Pettus | ZZZA – Corporate | William.Pettus@PremiseHealth.com |
-| Yuli Randolph | Instrctr, Grp Exrcs Vrtl | Yuli.Randolph@PremiseHealth.com |
+| Adam Twitty | Engineer, Software Sec Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Adriana Alves | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Adriana Scabilloni | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Aicha Elkadiri-Bensaid | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Aishwarya Ronad | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Al Mayo.PH | Developer 2, PHiXiT | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alaina Muszynski | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alex Magness.PH | Engineer, IT Collaboratio | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alex Pentecost.PH | Analyst, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alexandra Burghdoff | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alexandria Falato | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alexis Charrette | Supv, Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alexis Tallent.PH | Tester, PEN Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Allie Le | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alysha Brice | Mgr, Member Services | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Amanda Evans | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Amber Lankford | Spec, Fitness Virtual Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Amie Deak | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Amy Brueckl | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Amy Hutcheson | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Andrea Grammer | Supv, Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Andrew Williams | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Andy Oestrick | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Andy Wooldridge | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Anita Perkins | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Anjali Hendrickson | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Anna Brodnik | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Anna Pleso | Spec, Fitness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Antonio Jerkins | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Antwan Rogers | Spec, Fitness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| April Glasscock | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ashley Davis | Recruiter | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ashley DeVlieger | Dir, Benefits | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ashley Onstott | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Austin Duncan | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Bash Sule | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ben Rocher | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ben Samuel.PH | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Beth Stephens | Admin Assistant, Field | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Bhavana Sheshadri | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Bob Culver | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Boston Frazier | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brad Hayes.ph | Engineer, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Braden Henson | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brandon Dycus | Mgr, IT GRC | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brandon McKnight | Analyst, IT GRC Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brandon Sanders.PH | Engineer, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brandon Taylor.PH | Tester, PEN Jr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brett Teacher | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brian Hotaling | Architect, Enterprise Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Briana Roehling | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Bridgit Shoop | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brooke Nigl | Fitness Center Supervisor | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brooke Vrieze | Physician Recruiter | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Bryce Berry | Spec, Fitness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Caitlin Borsini | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Caitlin Simundza | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Caitlin Sullivan | Mgr, Fitness Center Multi | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Calvin Atkins | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cameron Haan.PH | Engineer, IT Access Mgmt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cammie Todd | Scorekeeper | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Carlie Robertson | Supv, Wellness Coach | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Carly Whitson | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Casie Kempke | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cassandra McCarty | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cecelia Cordera | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Chasity Tharpe | Spec, Physician Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cher Chambers | Physician Recruiter | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cheri Jacobs | Analyst, IT GRC Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Chris Scott | Tester, PEN Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Chrissie Shaw | Mgr, Fitness Center Multi | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Christian Jones | Dir, IT GRC | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Christine Lawrence | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cindy Hopkinson | Health Fitness Mgr SR | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Claudia Ramirez | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cody Cates | Tester, PEN Assoc | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cody Jones.PH | Dev, PHiXiT 1 | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Colleen Smith | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Courtney Bush.PH | Architect, PHiXiT | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cristian Rodriguez.PH | Analyst, IT Access Mgmt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Da-Shanda Burton | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dana Ryan | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Danielle Dungen | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Danielle Welling | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Darryl Fowlkes | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dave Hoogsteen | VP, Talent Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dave Muehling | VP, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David Price | Engineer, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David VanderWoude | Mgr, IT Security Ops | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dee Cliatt | Spec, Fitness Virtual | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Delaney Stone-Kerr | Coord, Wellness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dennis McMinn | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Devon White | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Diana Crutchfield | Admin Assistant, Field | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dianne Johnson | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Diyego Chavez | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Doryn Wolf | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Duclaire Tamotsop | Analyst, IT Security Ops | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dylan Jacoby | Mgr, IT GRC | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ed Barragan | ZZZA - Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Edwin Roberson | Mgr, Talent Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Elijah Salters | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Elisha Quillen Smith | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Elizabeth Acuna | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Elizabeth Helm | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Emily Greco | Spec, Physician Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Emily McLaren | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Emily Perkins | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Emily Swarm | Recruiter | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Endrina Sullivan | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Erica Hicks | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Erika Webb | Occupational Health Nurse | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Erin King | Admin Assistant, Field | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Erin Rickman | Mgr, Digital Wellness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Eugenio Cilento.ph | Tester, PEN Jr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Evan Ellacott | ZZZA – Intern | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Evelyn Cronnon | Engineer, Cloud | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Gabriel Manjarrez | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Gabrielle Dauntain | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Geronimo Rios | Supv, Recreation | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ginger Cox | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Gorman Houston | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Griselle Rodriguez Ramos | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Haden McWhorter | Chief Information Officer | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Heather Gonzales | Coord, eHS Recruitment | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Heidi Cerosky | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Helene Teeters | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Holly O'Neill | Operations Specialist | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Hugh Ford | Spec, Property Planner | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Irma Rios | Scorekeeper | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Israel Santillan | Spec, Recreation | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jackie Fuccillo | Prgrm Mgr, Benefits | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jacob Boling | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jacob Guilliams | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| James Bryant | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| James McNichol | Supv, Exrcse Physiologist | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jamie Bailey | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Janae Gray | Spec, Fitness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jarad.Mack.PH | Engineer, Desktop | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jasmine Hardman | Wellness Coach, Field | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jasmine Manuel-McCorkle | Spec, Fitness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jay Rolando | Prgrm Mgr, Physical Sec | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| JD Meek.PH | Engineer Sr, IT General | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jeannette Schuler | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jeff Ligon | Mgr, Talent Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jenna Glyder | Group Exercise Class Instructor | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jenni Teaters | Mgr, Recruitmnt Marketing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jennifer Erwin | Admin, Benefits | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jennifer Horvath | AVP, Talent Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jennifer Robins | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jessica Cravens | Mgr, Fitness Center Multi | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jessica Brown | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jessica James Roxby | ZZZA – Fitness Services | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jessica Joos | Spec, Fitness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jessica Plas | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jill Graham | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jill Seltzer | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jillian Scott | Dir, IT GRC | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jim Hofstee.PH | Director, Information Security Systems | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jim Tarwater | VP, IT Partnerships | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jo Munoz | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Joanna Jo | Admin Assistant, Field | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jody Graham | Fitness Center Manager | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Joe Balderas | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Joel Wright | Health Fitness Specialist | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Joey Johnson | Chief Info Sec Officer | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Joey Mullins | Spec, Fitness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy1 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy2 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy3 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy6 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy7 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jordimar Arriaga | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Joseph Chapman | Spec, Fitness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Josh Paveglio | Scorekeeper | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Josh Peregrino | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Julie Carney | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Julie Fullerton | Group Exercise Class Inst | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Julio Cortes | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Justin Groff | Engineer, IT Access Mgmt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Justin Williams | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kaitlyn Vaillancourt | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Karissa Newman | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Karon Ford.PH | Engineer, Access Mgmt Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Katherine Illescas | Group Exercise Class Inst | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Katie Britt | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kaye Kass | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kelley Langendoerfer | Coord, Operations | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kelseia Hertzog | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ken Hurren | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kennedy Soyk | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kerri Jokala | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kimberly Carroll | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kolby Vestal | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kristine Kim | Admin Assistant Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kristyn Gibson | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Kyle Drennen | Analyst, IT GRC | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Landon Stubblefield.PH | Dir, IT Collab & Commun | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Laqueta Ladson | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Larry Peck.PH | Manager, IT Sec | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Larry Savidge | Analyst, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Laura Harrison | Mgr, IT GRC | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Laura Steele | Mgr, Talent Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lauren Keenan.PH | Analyst, IT Access Mgmt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lauren Nealy | AVP, Talent Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lauren Rogers.PH | Mgr, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Laurie Kay | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Leah Martin | Admin Assistant, Field | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Leah Shea | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Leslie Gannon | Dir, Digital Wellness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Leslie Sexton | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lewis Alexander.PH | Mgr, IT Security Ops | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Libby Gayle | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lindsay Aur | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lionell Pate | Group Exercise Class Inst | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lisa Duncan | SVP, Ent. Transformation | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lisa.Michinski.PH | Engineer, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lisa Zirman | Wellness Coach, Field | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Liz Gorski | Analyst, IT Security Ops | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Loly Labhart | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lorelle Santiago Jordan | Exercise Physiologist | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lori Book | Coord, Care RN VPC | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lydia Vizmeg | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lydia Weinberg | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Macarena Villarroel | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Maleah Flynn | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Marin Koebert | Group Exercise Class Inst | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Marissa Carlson | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mark Mirano | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Marti Ewing | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Martin Otto | Mgr, Talent Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mary Faulkner | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mary Kiley | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mary Veracco | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Maryann Quinn | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mathew Diaz-Buil | Exercise Physiologist | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Matt Pierce | Analyst, IT GRC Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Matt Watkins | Prgrm Mgr, Military | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Matthew Carroll | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Meena Venkat | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Melanie Bohac | Dir, IT GRC | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Melissa Brown | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Melissa Pieciak | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Melody Garland | Dir, Property & Facility | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Melody Tijerina | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Meredith Jones | Mgr, Talent Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Merrill Dozier | AVP, Operations | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mia Mundy | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Michael Ooms | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Michael Zeller | Architect, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Michelle Batliner | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Michelle Bernstein | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Michelle Collings | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Michelle Faust | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mickey Moore | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mike Fornal.PH | Engineer, Cloud Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Milan Vigil | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Moreen Beierlein | AVP, Enterprise Architect | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nadeem Douba | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Naho Shinmura | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nancy Olson | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Natasha Hunter | Dir, Enterprise Architect | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nehemiah Wyant | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nick Brazelton | ZZZA – Fitness Services | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nick Goebel | Analyst, IT Security Ops | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nicki Voisine | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nicole Eastman | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nicole.Lina.PH | Developer Sr, PHiXiT | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nicole Nagasaka | Exercise Physiologist | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nicole Thomas | Admin Assistant Executive | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nikki Strickland | Ergonomics Coach VPC | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nneka Smith | Partner, Tlnt Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Orlando Prieto | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Parul Gala | Wellness Coach, Field | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Patricia Pierce | Contract, Coord, Facilities | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Patty Mitchell-Bayman | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Paul Neumann | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Payal Shah | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Peach Freeman | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Praveen Gupta | ZZZA - Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Preston Baggerly | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rachel Parnell | VP, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ray Arceneaux | Project Mgr, Property | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rebecca Lesley-Paulk | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rebekah Venable | Physician Assistant | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rich Kokott | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rick Forristall | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rick Pitts | Recruiter eHS | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Riley Callard | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Risa Snapp | Mgr, Fitness Center Multi | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Rob Gruber | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Robin Hurst.PH | Analyst, Access Mgmt Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Roland Blandon | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ronnie Sipes | Coord, Facilities Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Ryan.Brewer.PH | Developer Sr, PHiXiT | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sahar Blackman | Mgr, Talent Acquisition | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Samantha Keltos | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Samantha McCulloch | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sandy Gross | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sarah Danner | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sarah Jacobs | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sarah K. Clark | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sarah Murchison | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Savannah Heithcock | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Savina Ramos | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Scott Shearer | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sean Frost | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Shalini Akula | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sheila Harrell | Coord, Wellness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Shermarco Elem | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sherri Marshall | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sionna Lyda | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Staci Moseley | Advisor, TA | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Stephen AlSheikhli | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Steve Lodholz | SVP, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Steve Ross | Engineer, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Steven Cardwell | VP, Benefits & Wellbeing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Steven Zepeda | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sue Brown | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Suneetha Golla.PH | Mgr, IT Access Mgmt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Susan Bloomberg | Prgrm Mgr, Wellness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Susan Casassa | Mgr, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Susan Elwell | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Susan Neumann | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sydney Raley | Mgr, Admin Services | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Sydney Weinstein | Analyst, Business Assoc | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Talend User | IT Test Account | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Talibah Fogel | Admin Asst/field | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Tanya Gould | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Taren Bowen | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Terrence Friend | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Tess Roux | Trainer, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Theresa Allen | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Tia Williams | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Tianna Ryan.PH | Analyst, IT Access Mgmt | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Tracy Evans | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Travis Ezell.PH | Engineer, IT Collaboratio | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Travis Slone | Analyst, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Varanda Bell | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Vianica Warren | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Vicki Renda | Supv, Fitness Center | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Victoria Alexander | Spec, Fitness Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Victoria De La Hoya | Spec, Fitness | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Vince Sosa | Exercise Physiologist | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Vince Zager | Group Exercise Class Inst | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Wade Smyth | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Wednesdee Canale | Mgr, Wellness Program | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Wendy Johnson | Spec, Talent Sourcing | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| William Dawson | Instrctr, Grp Exrcse Clss | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| William Pettus.PH | ZZZA - Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Yuli Randolph | Instrctr, Grp Exrcs Vrtl | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
 
 ## Security
 
 | Name | Role | Email |
 |------|------|-------|
-| Adam Twitty | Engineer, Software Sec Sr | Adam.Twitty@PremiseHealth.com |
-| Alex Pentecost.PH | Analyst, IT Scrty Ops Sr | Alex.Pentecost@premisehealth.com |
-| Alex Pentecost | Analyst, IT Scrty Ops Sr | Alex.Pentecost@PremiseHealth.com |
-| Alexis Tallent.PH | Tester, PEN Sr. | Alexis.Tallent@premisehealth.com |
-| Alexis Tallent | Tester, PEN Sr. | Alexis.Tallent@PremiseHealth.com |
-| Austin Duncan | ZZZA – Corporate | Austin.Duncan@PremiseHealth.com |
-| Brad Hayes.ph | Engineer, IT Security | Brad.Hayes@premisehealth.com |
-| Brandon Taylor.PH | Tester, PEN Jr. | Brandon.Taylor@premisehealth.com |
-| Brandon Taylor | Tester, PEN Assoc | Brandon.Taylor@PremiseHealth.com |
-| Chris Scott | Tester, PEN Sr. | Chris.Scott@PremiseHealth.com |
-| Cody Cates | Tester, PEN Assoc | Cody.Cates@PremiseHealth.com |
-| Dave Muehling | VP, IT Security | Dave.Muehling@PremiseHealth.com |
-| David Price | Engineer, IT Scrty Ops Sr | David.Price@PremiseHealth.com |
-| David VanderWoude | Mgr, IT Security Ops | David.VanderWoude@PremiseHealth.com |
-| Duclaire Tamotsop | Analyst, IT Security Ops | Duclaire.Tamotsop@premisehealth.com |
-| Duclaire Tamotsop | Analyst, IT Security Ops | Duclaire.Tamotsop@PremiseHealth.com |
-| Eugenio Cilento.ph | Tester, PEN Jr. | Eugenio.Cilento@premisehealth.com |
-| Eugenio Cilento | Engineer, IT Security Ops | Eugenio.Cilento@PremiseHealth.com |
-| Evelyn Cronnon | Engineer, Cloud | Evelyn.Cronnon@premisehealth.com |
-| Evelyn Cronnon | Engineer, Cloud | Evelyn.Cronnon@PremiseHealth.com |
-| JD Meek.PH | Engineer Sr, IT General | JD.Meek@PremiseHealth.com |
-| JD Meek | Engineer, IT Scrty Ops Sr | JD.Meek@PremiseHealth.com |
-| Jim Hofstee.PH | Director, Information Security Systems | Jim.Hofstee@PremiseHealth.com |
-| Jim Hofstee | AVP, IT Security | Jim.Hofstee@PremiseHealth.com |
-| Joey Johnson | Chief Info Sec Officer | Joey.Johnson@PremiseHealth.com |
-| Johnny Testy1 | Temp Test User | Johnny.Testy1@PremiseHealth.com |
-| Johnny Testy2 | Temp Test User | Johnny.Testy2@PremiseHealth.com |
-| Johnny Testy3 | Temp Test User | johnny.testy3@premisehealth.com |
-| Johnny Testy6 | Temp Test User | Johnny.Testy6@PremiseHealth.com |
-| Johnny Testy7 | Temp Test User | Johnny.Testy7@PremiseHealth.com |
-| Larry Peck.PH | Manager, IT Sec | Larry.Peck@PremiseHealth.com |
-| Larry Savidge | Analyst, IT Scrty Ops Sr | Larry.Savidge@premisehealth.com |
-| Larry Savidge | Analyst, IT Scrty Ops Sr | Larry.Savidge@PremiseHealth.com |
-| Lauren Rogers.PH | Mgr, IT Security | Lauren.Rogers@PremiseHealth.com |
-| Lauren Rogers | Dir, IT Security Ops | Lauren.Rogers@PremiseHealth.com |
-| Lisa.Michinski.PH | Engineer, IT Security | Lisa.Michinski@premisehealth.com |
-| Liz Gorski | Analyst, IT Security Ops | Liz.Gorski@PremiseHealth.com |
-| Mike Fornal.PH | Engineer, Cloud Sr | Mike.Fornal@premisehealth.com |
-| Mike Fornal | Engineer, Cloud Sr | Mike.Fornal@PremiseHealth.com |
-| Nadeem Douba | ZZZA – Corporate | Nadeem.Douba@PremiseHealth.com |
-| Nick Goebel | Analyst, IT Security Ops | Nick.Goebel@premisehealth.com |
-| Roland Blandon | ZZZA – Corporate | Roland.Blandon@PremiseHealth.com |
-| Steve Lodholz | SVP, IT Security | Steve.Lodholz@PremiseHealth.com |
-| Steve Ross | Engineer, IT Scrty Ops Sr | Steve.Ross@PremiseHealth.com |
-| SVC-P-Airtame |  | SVC-P-Airtame@premisehealth.com |
-| API-AZURE |  | SVC-P-API-AZURE@premisehealth.com |
-| Certsvc |  |  |
-| SVC-P-EHS |  | SVC-P-EHS@premisehealth.com |
-| GitLabJenkinsbot |  |  |
-| Appreciation and Recognition |  | SVC-P-Praise@PremiseHealth.com |
-| SVC-P-Proofpoint |  | SVC-P-Proofpoint@premisehealth.com |
-| SVC-P-QuestODM |  | SVC-P-QuestODM@premisehealth.com |
-| Travis Slone | Analyst, IT Scrty Ops Sr | Travis.Slone@PremiseHealth.com |
+| Adam Twitty | Engineer, Software Sec Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alex Pentecost.PH | Analyst, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Alexis Tallent.PH | Tester, PEN Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Austin Duncan | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brad Hayes.ph | Engineer, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Brandon Taylor.PH | Tester, PEN Jr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Chris Scott | Tester, PEN Sr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Cody Cates | Tester, PEN Assoc | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Dave Muehling | VP, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David Price | Engineer, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| David VanderWoude | Mgr, IT Security Ops | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Duclaire Tamotsop | Analyst, IT Security Ops | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Eugenio Cilento.ph | Tester, PEN Jr. | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Evelyn Cronnon | Engineer, Cloud | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| JD Meek.PH | Engineer Sr, IT General | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Jim Hofstee.PH | Director, Information Security Systems | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Joey Johnson | Chief Info Sec Officer | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy1 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy2 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy3 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy6 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Johnny Testy7 | Temp Test User | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Larry Peck.PH | Manager, IT Sec | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Larry Savidge | Analyst, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lauren Rogers.PH | Mgr, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Lisa.Michinski.PH | Engineer, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Liz Gorski | Analyst, IT Security Ops | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Mike Fornal.PH | Engineer, Cloud Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nadeem Douba | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Nick Goebel | Analyst, IT Security Ops | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Roland Blandon | ZZZA – Corporate | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Steve Lodholz | SVP, IT Security | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Steve Ross | Engineer, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
+| Travis Slone | Analyst, IT Scrty Ops Sr | Microsoft.Graph.PowerShell.Models.MicrosoftGraphUser.Mail |
 
 

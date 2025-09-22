@@ -41,19 +41,21 @@ Lists key team members, their roles, and contact info for collaboration, code re
 "@
 
 
-# 6. For each group, add a Markdown table with deduplication and filtering
+
+# 6. For each group, add a Markdown table with global deduplication and sorting
+$globalSeenEmails = @{}
 foreach ($group in $groups.Keys) {
     $md += "## $group`n`n"
     $md += "| Name | Role | Email |`n"
     $md += "|------|------|-------|`n"
     $groupUsers = Get-UsersByGroup $users $groups[$group] |
-        Where-Object { $_.Mail -and $_.DisplayName -and $_.JobTitle } # Filter out missing info
-    # Deduplicate by email (case-insensitive)
-    $seenEmails = @{}
+        Where-Object { $_.Mail -and $_.DisplayName -and $_.JobTitle }
+    # Sort users by DisplayName
+    $groupUsers = $groupUsers | Sort-Object DisplayName
     foreach ($u in $groupUsers) {
         $email = $u.Mail.ToLower()
-        if (-not $seenEmails.ContainsKey($email)) {
-            $seenEmails[$email] = $true
+        if (-not $globalSeenEmails.ContainsKey($email)) {
+            $globalSeenEmails[$email] = $true
             $name = $u.DisplayName -replace '\|', '\|'
             $role = $u.JobTitle -replace '\|', '\|'
             $md += "| $name | $role | $u.Mail |`n"
