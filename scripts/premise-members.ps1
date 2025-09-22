@@ -62,7 +62,7 @@ $users = $orgUsers.Values
 $groups = @{
     "Developers" = @("Development", "Engineering", "Software", "Dev")
     "IT"         = @("IT", "Information Technology", "Tech Support")
-    "Security"   = @("Security", "InfoSec", "Cybersecurity")
+    "Security"   = @("Security Operations", "InfoSec", "Cybersecurity")
 }
 
 # 4. Helper: Filter users by department keywords
@@ -76,7 +76,6 @@ function Get-UsersByGroup($users, $keywords) {
     }
 }
 
-
 # 5. Start Markdown output with AI awareness comment
 $md = @"
 <!--
@@ -89,11 +88,6 @@ This file is auto-generated from Microsoft 365 directory.
 Lists key team members, their roles, and contact info for collaboration, code review, and escalation.
 
 "@
-
-
-
-
-
 
 # 6. Group by manager/team, use tables within each group, and ensure email is correct
 $globalSeenEmails = @{}
@@ -116,14 +110,16 @@ foreach ($group in $groups.Keys) {
     $allManagers = ($managers + $topLevelEmails) | Sort-Object -Unique
     # Only output section if there are users
     if ($groupUsers.Count -gt 0) {
-        $md += "## $group`n`n"
+        $md += "`n## $group`n`n"
         foreach ($mgrEmail in $allManagers) {
             $mgr = $userByEmail[$mgrEmail]
             $mgrName = if ($mgr) { $mgr.DisplayName } else { $mgrEmail }
             $mgrRole = if ($mgr) { $mgr.JobTitle } else { "Manager" }
-            $md += "### $mgrName ($mgrRole)`n`n"
-            $md += "| Name | Role | Email | Reports To (Email) |`n"
-            $md += "|------|------|-------|-------------------|`n"
+            $mgrEmailStr = if ($mgr) { $mgr.Mail } else { $mgrEmail }
+            $mgrEmailLink = if ($mgrEmailStr) { "[${mgrEmailStr}](mailto:${mgrEmailStr})" } else { "" }
+            $md += "### $mgrName ($mgrRole, $mgrEmailLink)`n`n"
+            $md += "| Name | Role | Email |`n"
+            $md += "|------|------|-------|`n"
             $directs = $groupUsers | Where-Object {
                 $_.Manager -and $_.Manager.AdditionalProperties -and $_.Manager.AdditionalProperties.mail -and ($_.Manager.AdditionalProperties.mail.ToLower() -eq $mgrEmail)
             }
@@ -139,19 +135,24 @@ foreach ($group in $groups.Keys) {
                 $globalSeenEmails[$email] = $true
                 $name = $u.DisplayName -replace '\|', '\|'
                 $role = $u.JobTitle -replace '\|', '\|'
-                # Try to get manager's email
-                $managerEmail = $null
-                if ($u.Manager -and $u.Manager.AdditionalProperties -and $u.Manager.AdditionalProperties.mail) {
-                    $managerEmail = $u.Manager.AdditionalProperties.mail
-                }
-                $md += "| $name | $role | $($u.Mail) | $managerEmail |`n"
+                $emailLink = if ($email) { "[${email}](mailto:${email})" } else { "" }
+                $md += "| $name | $role | $emailLink |`n"
             }
             $md += "`n"
         }
     }
 }
 
-# 7. Write to file
+# # 7. Write to file
+# # 7a. Append all unique departments (debugging)
+# $departments = $users | Where-Object { $_.Department } | ForEach-Object { $_.Department } | Sort-Object -Unique
+# $md += "`n---`n"
+# $md += "### Debug: All Departments in Directory`n`n"
+# foreach ($dept in $departments) {
+#     $md += "- $dept`n"
+# }
+
+# 7b. Write to file
 $md | Set-Content -Path "premise-members.md" -Encoding UTF8
 
 Write-Host "premise-members.md generated successfully."
