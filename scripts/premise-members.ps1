@@ -93,7 +93,11 @@ foreach ($group in $groups.Keys) {
     # Ensure exactly one blank line before group heading
     $md = $md.TrimEnd("`n") + "`n`n## $group`n`n"
     foreach ($sub in $subGroups) {
-        $usersInSub = $users | Where-Object { $_.Department -eq $sub -and $_.Mail -and $_.DisplayName -and $_.JobTitle }
+        $usersInSub = $users | Where-Object {
+            $_.Department -eq $sub -and $_.Mail -and $_.DisplayName -and $_.JobTitle -and
+            ($_.Mail -notmatch '\.ph@') -and
+            ($_.DisplayName -notmatch '(?i)\.ph$')
+        }
         if ($usersInSub.Count -eq 0) { continue }
         # Ensure exactly one blank line before department heading
         $md = $md.TrimEnd("`n") + "`n`n### $sub`n`n"
@@ -107,7 +111,7 @@ foreach ($group in $groups.Keys) {
             $email = $director.Mail.ToLower()
             if ($seenEmails.ContainsKey($email)) { continue }
             $seenEmails[$email] = $true
-            $md += "**Director:** $($director.DisplayName) ($($director.JobTitle)) - [$($director.Mail)](mailto:$($director.Mail))`n"
+            $md += "**Director:** $($director.DisplayName) ($($director.JobTitle)) - [$email](mailto:$email)`n"
 
             # Find managers reporting to this director (match 'mgr' case-insensitive)
             $managers = $usersInSub | Where-Object {
@@ -120,7 +124,7 @@ foreach ($group in $groups.Keys) {
                 $mEmail = $manager.Mail.ToLower()
                 if ($seenEmails.ContainsKey($mEmail)) { continue }
                 $seenEmails[$mEmail] = $true
-                $md += "`n- **Manager:** $($manager.DisplayName) ($($manager.JobTitle)) - [$($manager.Mail)](mailto:$($manager.Mail))`n"
+                $md += "`n- **Manager:** $($manager.DisplayName) ($($manager.JobTitle)) - [$mEmail](mailto:$mEmail)`n"
 
                 # Find team members reporting to this manager
                 $team = $usersInSub | Where-Object {
@@ -135,7 +139,7 @@ foreach ($group in $groups.Keys) {
                         $memEmail = $member.Mail.ToLower()
                         if ($seenEmails.ContainsKey($memEmail)) { continue }
                         $seenEmails[$memEmail] = $true
-                        $md += "    - $($member.DisplayName) ($($member.JobTitle)) - [$($member.Mail)](mailto:$($member.Mail))`n"
+                        $md += "    - $($member.DisplayName) ($($member.JobTitle)) - [$memEmail](mailto:$memEmail)`n"
                     }
                 }
             }
@@ -154,7 +158,7 @@ foreach ($group in $groups.Keys) {
                     $memEmail = $member.Mail.ToLower()
                     if ($seenEmails.ContainsKey($memEmail)) { continue }
                     $seenEmails[$memEmail] = $true
-                    $md += "  - $($member.DisplayName) ($($member.JobTitle)) - [$($member.Mail)](mailto:$($member.Mail))`n"
+                    $md += "  - $($member.DisplayName) ($($member.JobTitle)) - [$memEmail](mailto:$memEmail)`n"
                 }
             }
 
