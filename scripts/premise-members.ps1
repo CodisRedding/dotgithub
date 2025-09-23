@@ -95,15 +95,15 @@ foreach ($group in $groups.Keys) {
     foreach ($sub in $subGroups) {
         $usersInSub = $users | Where-Object {
             $_.Department -eq $sub -and $_.Mail -and $_.DisplayName -and $_.JobTitle -and
-            ($_.Mail -notmatch '\\.ph@') -and
-            ($_.DisplayName -notmatch '(?i)\\.ph$')
+            ($_.Mail -notmatch '\.ph@') -and
+            ($_.DisplayName -notmatch '(?i)\.ph$')
         }
         if ($usersInSub.Count -eq 0) { continue }
-        # Ensure exactly one blank line before department heading
-        $md = $md.TrimEnd("`n") + "`n`n### $sub`n`n"
 
-        # Track users already output in this department
+        # Buffer department output
+        $deptMd = ""
         $seenEmails = @{}
+        $hasOutput = $false
 
         # Find directors in this department (match 'Dir' case-insensitive)
         $directors = $usersInSub | Where-Object { $_.JobTitle -match '(?i)Dir' -and $_.JobTitle }
@@ -111,7 +111,8 @@ foreach ($group in $groups.Keys) {
             $email = $director.Mail.ToLower()
             if ($seenEmails.ContainsKey($email)) { continue }
             $seenEmails[$email] = $true
-            $md += "**Director:** $($director.DisplayName) ($($director.JobTitle)) - [$email](mailto:$email)`n"
+            $deptMd += "**Director:** $($director.DisplayName) ($($director.JobTitle)) - [$email](mailto:$email)`n"
+            $hasOutput = $true
 
             # Find managers reporting to this director (match 'mgr' case-insensitive)
             $managers = $usersInSub | Where-Object {
@@ -124,7 +125,8 @@ foreach ($group in $groups.Keys) {
                 $mEmail = $manager.Mail.ToLower()
                 if ($seenEmails.ContainsKey($mEmail)) { continue }
                 $seenEmails[$mEmail] = $true
-                $md += "`n- **Manager:** $($manager.DisplayName) ($($manager.JobTitle)) - [$mEmail](mailto:$mEmail)`n"
+                $deptMd += "`n- **Manager:** $($manager.DisplayName) ($($manager.JobTitle)) - [$mEmail](mailto:$mEmail)`n"
+                $hasOutput = $true
 
                 # Find team members reporting to this manager
                 $team = $usersInSub | Where-Object {
@@ -134,12 +136,13 @@ foreach ($group in $groups.Keys) {
                     $_.JobTitle
                 }
                 if ($team.Count -gt 0) {
-                    $md += "  - Team:`n"
+                    $deptMd += "  - Team:`n"
                     foreach ($member in ($team | Sort-Object @{ Expression = { $_.JobTitle }; Ascending = $true }, @{ Expression = { $_.DisplayName }; Ascending = $true })) {
                         $memEmail = $member.Mail.ToLower()
                         if ($seenEmails.ContainsKey($memEmail)) { continue }
                         $seenEmails[$memEmail] = $true
-                        $md += "    - $($member.DisplayName) ($($member.JobTitle)) - [$memEmail](mailto:$memEmail)`n"
+                        $deptMd += "    - $($member.DisplayName) ($($member.JobTitle)) - [$memEmail](mailto:$memEmail)`n"
+                        $hasOutput = $true
                     }
                 }
             }
@@ -153,18 +156,23 @@ foreach ($group in $groups.Keys) {
                 $_.JobTitle
             }
             if ($nonMgrTeam.Count -gt 0) {
-                $md += "`n- Team:`n"
+                $deptMd += "`n- Team:`n"
                 foreach ($member in ($nonMgrTeam | Sort-Object @{ Expression = { $_.JobTitle }; Ascending = $true }, @{ Expression = { $_.DisplayName }; Ascending = $true })) {
                     $memEmail = $member.Mail.ToLower()
                     if ($seenEmails.ContainsKey($memEmail)) { continue }
                     $seenEmails[$memEmail] = $true
-                    $md += "  - $($member.DisplayName) ($($member.JobTitle)) - [$memEmail](mailto:$memEmail)`n"
+                    $deptMd += "  - $($member.DisplayName) ($($member.JobTitle)) - [$memEmail](mailto:$memEmail)`n"
+                    $hasOutput = $true
                 }
             }
 
-            $md += "`n"
+            $deptMd += "`n"
         }
-        $md += "`n"
+
+        # Only show department heading if there is actual output
+        if ($hasOutput) {
+            $md = $md.TrimEnd("`n") + "`n`n### $sub`n`n" + $deptMd + "`n"
+        }
     }
 }
 

@@ -72,8 +72,6 @@ Lists key team members, their roles, and contact info for collaboration, code re
 
 ## IT
 
-### Data Management
-
 ### Infrast - Engineering
 
 **Director:** Nate Kostrba (Dir, Cloud Services) - [nate.kostrba@premisehealth.com](mailto:nate.kostrba@premisehealth.com)
@@ -85,7 +83,7 @@ Lists key team members, their roles, and contact info for collaboration, code re
   - James Inger (Engineer, Cloud Sr) - [james.inger@premisehealth.com](mailto:james.inger@premisehealth.com)
   - Jordan Evatt (Engineer, Cloud Sr) - [jordan.evatt@premisehealth.com](mailto:jordan.evatt@premisehealth.com)
 
-**Director:** Mark Layne.PH (Dir, Infra Systems) - [mark.layne@premisehealth.com](mailto:mark.layne@premisehealth.com)
+**Director:** Mark Layne (Dir, Systems) - [mark.layne@premisehealth.com](mailto:mark.layne@premisehealth.com)
 
 - Team:
   - Ben Stiltner (Admin, Database Sr) - [ben.stiltner@premisehealth.com](mailto:ben.stiltner@premisehealth.com)
@@ -113,8 +111,6 @@ Lists key team members, their roles, and contact info for collaboration, code re
   - Brent Shults (Engineer, IT Solutions Sr) - [brent.shults@premisehealth.com](mailto:brent.shults@premisehealth.com)
   - Sean Whorley (Engineer, IT Solutions Sr) - [sean.whorley@premisehealth.com](mailto:sean.whorley@premisehealth.com)
   - Swapna Giripragada (Team Lead, Qlty Assurance) - [swapna.giripragada@premisehealth.com](mailto:swapna.giripragada@premisehealth.com)
-
-**Director:** Nate Kostrba.PH (Director, Cloud Services) - [nate.kostrba@premisehealth.com](mailto:nate.kostrba@premisehealth.com)
 
 
 
