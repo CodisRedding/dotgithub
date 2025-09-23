@@ -1,3 +1,4 @@
+
 # premise-members.ps1
 # Requires: Microsoft.Graph PowerShell module
 # Usage: Run in PowerShell with appropriate permissions
@@ -5,18 +6,15 @@
 # 1. Connect to Microsoft Graph
 Connect-MgGraph -Scopes "User.Read.All"
 
-
-
 # 2. Fetch all users with relevant fields and their managers
 $users = Get-MgUser -Select "displayName,mail,jobTitle,department,manager" -ExpandProperty Manager -All
-
-
-### No topLevelEmails or recursion needed; use all $users as-is
 
 # Build a hashtable of user emails to user objects for quick lookup
 $userByEmail = @{}
 foreach ($u in $users) {
-    if ($u.Mail) { $userByEmail[$u.Mail.ToLower()] = $u }
+    if ($u.Mail) {
+        $userByEmail[$u.Mail.ToLower()] = $u
+    }
 }
 
 # Department Groups
@@ -45,19 +43,25 @@ foreach ($u in $users) {
 # - Team Member (no specific keyword, just those reporting to a manager)
 
 # 3. Define department groups (we made these group names) and their departments (real department names)
-$groups = @{
-    "Development" = @("Development Management", "Enterprise Architecture")
+# Use [ordered] to guarantee group and department order in all PowerShell versions
+$groups = [ordered]@{
+    "Development" = @(
+        "Development Management",
+        "Enterprise Architecture"
+    )
+    "Security" = @(
+        "Security Operations"
+    )
     "IT" = @(
         "Data Management",
-        "Infrast - Customer Spt",
+        # "Infrast - Customer Spt",
         "Infrast - Engineering",
-        "Infrast - Inventory",
-        "Infrast - Telcom & Data",
-        "Infrastructure Apps",
-        "Infrastructure-Impl/Field",
-        "Operations - General"
+        # "Infrast - Inventory",
+        # "Infrast - Telcom & Data",
+        "Infrastructure Apps"
+        # "Infrastructure-Impl/Field",
+        # "Operations - General"
     )
-    "Security" = @("Security Operations")
 }
 
 # 4. Helper: Filter users by department keywords
@@ -81,26 +85,25 @@ Copilot/AI: This file lists key team members, their roles, and contact info for 
 
 This file is auto-generated from Microsoft 365 directory.  
 Lists key team members, their roles, and contact info for collaboration, code review, and escalation.
-
 "@
-
-
 
 # 6. Group by department group > department > director > manager > team
 foreach ($group in $groups.Keys) {
     $subGroups = $groups[$group]
-    $md += "`n## $group`n`n"
+    # Ensure exactly one blank line before group heading
+    $md = $md.TrimEnd("`n") + "`n`n## $group`n`n"
     foreach ($sub in $subGroups) {
-        $usersInSub = $users | Where-Object { $_.Department -eq $sub -and $_.Mail -and $_.DisplayName }
+        $usersInSub = $users | Where-Object { $_.Department -eq $sub -and $_.Mail -and $_.DisplayName -and $_.JobTitle }
         if ($usersInSub.Count -eq 0) { continue }
-        $md += "### $sub`n"
+        # Ensure exactly one blank line before department heading
+        $md = $md.TrimEnd("`n") + "`n`n### $sub`n`n"
 
         # Track users already output in this department
         $seenEmails = @{}
 
         # Find directors in this department (match 'Dir' case-insensitive)
-        $directors = $usersInSub | Where-Object { $_.JobTitle -match '(?i)Dir' }
-        foreach ($director in ($directors | Sort-Object DisplayName)) {
+        $directors = $usersInSub | Where-Object { $_.JobTitle -match '(?i)Dir' -and $_.JobTitle }
+        foreach ($director in ($directors | Sort-Object @{ Expression = { $_.JobTitle }; Ascending = $true }, @{ Expression = { $_.DisplayName }; Ascending = $true })) {
             $email = $director.Mail.ToLower()
             if ($seenEmails.ContainsKey($email)) { continue }
             $seenEmails[$email] = $true
@@ -108,30 +111,31 @@ foreach ($group in $groups.Keys) {
 
             # Find managers reporting to this director (match 'mgr' case-insensitive)
             $managers = $usersInSub | Where-Object {
-                $_.JobTitle -match '(?i)Mgr' -and
+                $_.JobTitle -match '(?i)Mgr' -and $_.JobTitle -and
                 $_.Manager -and
                 $_.Manager.AdditionalProperties.mail -and
                 ($_.Manager.AdditionalProperties.mail.ToLower() -eq $director.Mail.ToLower())
             }
-            foreach ($manager in ($managers | Sort-Object DisplayName)) {
+            foreach ($manager in ($managers | Sort-Object @{ Expression = { $_.JobTitle }; Ascending = $true }, @{ Expression = { $_.DisplayName }; Ascending = $true })) {
                 $mEmail = $manager.Mail.ToLower()
                 if ($seenEmails.ContainsKey($mEmail)) { continue }
                 $seenEmails[$mEmail] = $true
-                $md += "  - **Manager:** $($manager.DisplayName) ($($manager.JobTitle)) - [$($manager.Mail)](mailto:$($manager.Mail))`n"
+                $md += "`n- **Manager:** $($manager.DisplayName) ($($manager.JobTitle)) - [$($manager.Mail)](mailto:$($manager.Mail))`n"
 
                 # Find team members reporting to this manager
                 $team = $usersInSub | Where-Object {
                     $_.Manager -and
                     $_.Manager.AdditionalProperties.mail -and
-                    ($_.Manager.AdditionalProperties.mail.ToLower() -eq $manager.Mail.ToLower())
+                    ($_.Manager.AdditionalProperties.mail.ToLower() -eq $manager.Mail.ToLower()) -and
+                    $_.JobTitle
                 }
                 if ($team.Count -gt 0) {
-                    $md += "    - Team:`n"
-                    foreach ($member in ($team | Sort-Object DisplayName)) {
+                    $md += "  - Team:`n"
+                    foreach ($member in ($team | Sort-Object @{ Expression = { $_.JobTitle }; Ascending = $true }, @{ Expression = { $_.DisplayName }; Ascending = $true })) {
                         $memEmail = $member.Mail.ToLower()
                         if ($seenEmails.ContainsKey($memEmail)) { continue }
                         $seenEmails[$memEmail] = $true
-                        $md += "      - $($member.DisplayName) ($($member.JobTitle)) - [$($member.Mail)](mailto:$($member.Mail))`n"
+                        $md += "    - $($member.DisplayName) ($($member.JobTitle)) - [$($member.Mail)](mailto:$($member.Mail))`n"
                     }
                 }
             }
@@ -141,15 +145,16 @@ foreach ($group in $groups.Keys) {
                 $_.Manager -and
                 $_.Manager.AdditionalProperties.mail -and
                 ($_.Manager.AdditionalProperties.mail.ToLower() -eq $director.Mail.ToLower()) -and
-                ($_.JobTitle -notmatch '(?i)Mgr')
+                ($_.JobTitle -notmatch '(?i)Mgr') -and
+                $_.JobTitle
             }
             if ($nonMgrTeam.Count -gt 0) {
-                $md += "  - Team:`n"
-                foreach ($member in ($nonMgrTeam | Sort-Object DisplayName)) {
+                $md += "`n- Team:`n"
+                foreach ($member in ($nonMgrTeam | Sort-Object @{ Expression = { $_.JobTitle }; Ascending = $true }, @{ Expression = { $_.DisplayName }; Ascending = $true })) {
                     $memEmail = $member.Mail.ToLower()
                     if ($seenEmails.ContainsKey($memEmail)) { continue }
                     $seenEmails[$memEmail] = $true
-                    $md += "    - $($member.DisplayName) ($($member.JobTitle)) - [$($member.Mail)](mailto:$($member.Mail))`n"
+                    $md += "  - $($member.DisplayName) ($($member.JobTitle)) - [$($member.Mail)](mailto:$($member.Mail))`n"
                 }
             }
 
