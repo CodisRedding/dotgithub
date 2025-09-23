@@ -177,6 +177,9 @@ foreach ($group in $groups.Keys) {
 }
 
 # 7. Write to file
+
+# Remove multiple blank lines at end of file (MD012)
+$md = $md -replace "(\n){3,}$", "\n\n"
 $md | Set-Content -Path "premise-members.md" -Encoding UTF8
 
 Write-Host "premise-members.md generated successfully."

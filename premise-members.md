@@ -110,7 +110,4 @@ Lists key team members, their roles, and contact info for collaboration, code re
   - Adnan Baig (Architect, IT Solutions) - [adnan.baig@premisehealth.com](mailto:adnan.baig@premisehealth.com)
   - Brent Shults (Engineer, IT Solutions Sr) - [brent.shults@premisehealth.com](mailto:brent.shults@premisehealth.com)
   - Sean Whorley (Engineer, IT Solutions Sr) - [sean.whorley@premisehealth.com](mailto:sean.whorley@premisehealth.com)
-  - Swapna Giripragada (Team Lead, Qlty Assurance) - [swapna.giripragada@premisehealth.com](mailto:swapna.giripragada@premisehealth.com)
-
-
-
+  - Swapna Giripragada (Team Lead, Qlty Assurance) - [swapna.giripragada@premisehealth.com](mailto:swapna.giripragada@premisehealth.com)\n\n
