@@ -95,8 +95,8 @@ foreach ($group in $groups.Keys) {
     foreach ($sub in $subGroups) {
         $usersInSub = $users | Where-Object {
             $_.Department -eq $sub -and $_.Mail -and $_.DisplayName -and $_.JobTitle -and
-            ($_.Mail -notmatch '\.ph@') -and
-            ($_.DisplayName -notmatch '(?i)\.ph$')
+            ($_.Mail -notmatch '\\.ph@') -and
+            ($_.DisplayName -notmatch '(?i)\\.ph$')
         }
         if ($usersInSub.Count -eq 0) { continue }
         # Ensure exactly one blank line before department heading
